@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.ksr88.omega_seal_record.v1",
+ "seal_label": "OMEGA-000002021",
+ "verdict": "ALLOWED (integrity only)",
+ "sealed_at": "2026-12-06T15:36:04.532523+00:00",
+ "bundle": "artifacts/ksr88",
+ "bundle_merkle_root": "e449a7070de69115d2db1c5707319749b9a0f696826cbed9e1799727c9fe3f78",
+ "manifest_files": 9,
+ "verifier": "verify_ksr88_offline.py",
+ "means": "integrity only; not scientific truth"
+}

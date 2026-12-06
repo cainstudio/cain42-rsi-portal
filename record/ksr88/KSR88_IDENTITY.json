@@ -1,0 +1,272 @@
+[
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.288
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.272
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.24
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.232
+ },
+ {
+  "a": "Z5:1:train:3",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.272
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.168
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.2
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.208
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.232
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.2
+ },
+ {
+  "a": "Z5:2:train:4",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.2
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.288
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.168
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.464
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.328
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.304
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.28
+ },
+ {
+  "a": "Z5:3:train:0",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.464
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.256
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.272
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.24
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.288
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.2
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.24
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.208
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.328
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.312
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.32
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.296
+ },
+ {
+  "a": "Z5:3:train:3",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.312
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.232
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.304
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.304
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.32
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.312
+ },
+ {
+  "a": "Z5:3:train:4",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.304
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.232
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.2
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.28
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.296
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.296
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.312
+ },
+ {
+  "a": "Z5:3:train:5",
+  "b": "Z5:3:train:1",
+  "best_perm_acc": 0.296
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:1:train:3",
+  "best_perm_acc": 0.256
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:2:train:4",
+  "best_perm_acc": 0.224
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:0",
+  "best_perm_acc": 0.272
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:3",
+  "best_perm_acc": 0.24
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:4",
+  "best_perm_acc": 0.288
+ },
+ {
+  "a": "Z5:3:train:1",
+  "b": "Z5:3:train:5",
+  "best_perm_acc": 0.2
+ }
+]

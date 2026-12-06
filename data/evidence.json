@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-06T15:27:08.210077+00:00",
+ "generated_at": "2026-12-06T15:38:03.043404+00:00",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "summary": "KSR-87 found the exact boundary. The residual failures are order-3: 0/31 factor through any 2 coordinates, 31/31 through 3. A 3-ary operator can represent them, but learning it from a bounded probe budget fails (0.86 at 40 probes, gate 0.9), and passing the gate requires ~98% table coverage \u2014 memorisation, not invention.",
+ "summary": "KSR-88 changed the hypothesis class: the composed operator as a compact polynomial. 13/13 residual tasks recovered exactly and 8/8 admitted at a 70/30 split from the same observations. It does not transfer: 0.227 cross-task, 0.266 under role permutation. The evidence bottleneck is solved; identity is not.",
  "kpis": [
   {
-   "label": "2-ary expressible",
-   "value": 0,
-   "text": "0 / 31"
+   "label": "recovered exactly",
+   "value": 13,
+   "text": "13/13"
   },
   {
-   "label": "3-ary expressible",
-   "value": 31,
-   "text": "31 / 31"
+   "label": "admitted (70/30)",
+   "value": 8,
+   "text": "8 / 8"
   },
   {
-   "label": "admitted at 40 probes",
-   "value": 0,
-   "text": "0 / 12"
+   "label": "holdback accuracy",
+   "value": 1.0,
+   "text": "1.00"
   },
   {
-   "label": "accuracy at 40 probes",
-   "value": 0.8580000000000001,
-   "text": "0.86 (gate 0.90)"
+   "label": "cross-task transfer",
+   "value": 0.22666666666666666,
+   "text": "0.227"
   },
   {
-   "label": "coverage needed to admit",
-   "value": 0.9759999999999996,
-   "text": "98%"
+   "label": "identity under permutation",
+   "value": 0.2660740740740741,
+   "text": "0.266"
   },
   {
    "label": "API spend",
@@ -37,44 +37,60 @@
  "verdicts": [
   {
    "n": 1,
-   "name": "capability exists in principle",
+   "name": "compact recovery from bounded evidence",
    "verdict": "PASS",
-   "note": "31/31 residual tasks factor through 3 raw coordinates; 0/31 through any 2",
-   "evidence": "artifacts/ksr87/1_capability_exists_in_principle"
+   "note": "8/8 admitted at holdback>=0.9; holdback 1.00, unseen 1.00",
+   "evidence": "artifacts/ksr88/1_compact_recovery_from_bounded_evidence"
   },
   {
    "n": 2,
-   "name": "learnable from bounded evidence",
-   "verdict": "FAIL",
-   "note": "at 40 probes accuracy is 0.86 < 0.9 admission gate; 0/12 admitted",
-   "evidence": "artifacts/ksr87/2_learnable_from_bounded_evidence"
+   "name": "solves the residual class within a task",
+   "verdict": "PASS",
+   "note": "13/13 exact on the full carrier",
+   "evidence": "artifacts/ksr88/2_solves_the_residual_class_within_a_task"
   },
   {
    "n": 3,
-   "name": "non degenerate invention",
+   "name": "reusable operator across tasks",
    "verdict": "FAIL",
-   "note": "admission at 60+ probes requires ~98-100% table coverage, i.e. memorisation of the task's carrier",
-   "evidence": "artifacts/ksr87/3_non_degenerate_invention"
+   "note": "cross-task transfer 0.227 vs chance 0.20",
+   "evidence": "artifacts/ksr88/3_reusable_operator_across_tasks"
   },
   {
    "n": 4,
-   "name": "reusable higher arity operator",
-   "verdict": "PENDING",
-   "note": "operator roles are task-specific in this generator; sharing across tasks is untested",
-   "evidence": "artifacts/ksr87/4_reusable_higher_arity_operator"
+   "name": "recursive generational gain",
+   "verdict": "FAIL",
+   "note": "task-specific polynomials cannot raise fresh-task success",
+   "evidence": "artifacts/ksr88/4_recursive_generational_gain"
   },
   {
    "n": 5,
-   "name": "end to end recursive gain",
+   "name": "external validation",
+   "verdict": "PENDING",
+   "note": "no blinded judge, no external reproduction",
+   "evidence": "artifacts/ksr88/5_external_validation"
+  },
+  {
+   "n": 6,
+   "name": "identity under role permutation",
    "verdict": "FAIL",
-   "note": "no held-out gain from the residual class in KSR-84/85/86, and no admissible higher-arity operator here",
-   "evidence": "artifacts/ksr87/5_end_to_end_recursive_gain"
+   "note": "mean best-permutation accuracy 0.266, max 0.464, 0/54 pairs >= 0.9",
+   "evidence": "artifacts/ksr88/6_identity_under_role_permutation"
   }
  ],
  "contrasts": [
   {
-   "name": "2-ary expressibility",
-   "diff": 0.0,
+   "name": "within-task recovery",
+   "diff": 1.0,
+   "p": null,
+   "p_holm": null,
+   "pass": true,
+   "status": "OK",
+   "role": "secondary_ungated"
+  },
+  {
+   "name": "cross-task transfer",
+   "diff": 0.22666666666666666,
    "p": null,
    "p_holm": null,
    "pass": false,
@@ -82,11 +98,11 @@
    "role": "secondary_ungated"
   },
   {
-   "name": "3-ary expressibility",
-   "diff": 1.0,
+   "name": "identity under permutation",
+   "diff": 0.2660740740740741,
    "p": null,
    "p_holm": null,
-   "pass": true,
+   "pass": false,
    "status": "OK",
    "role": "secondary_ungated"
   }
@@ -401,178 +417,114 @@
  "cost_note": "compute units per repaired hard-class failure",
  "evidence": [
   {
-   "id": "KSR87_ARITY_DIAGNOSTIC",
+   "id": "KSR88_COMPOSED_RECOVERY",
    "kind": "data",
-   "title": "KSR87_ARITY_DIAGNOSTIC.json",
-   "sha": "878d051da1e3093b4a4175875f2b9fd14c3078db79a00960e9b9ae1f9eaae88b",
-   "size": 5262,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_ARITY_DIAGNOSTIC.json"
+   "title": "KSR88_COMPOSED_RECOVERY.json",
+   "sha": "54f5aeb7fb98c7a6bb4d9f770e15f62da8ccb11ad7e30987341d907c186d4247",
+   "size": 374,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_COMPOSED_RECOVERY.json"
   },
   {
-   "id": "KSR87_FINAL_REPORT",
+   "id": "KSR88_FINAL_REPORT",
    "kind": "data",
-   "title": "KSR87_FINAL_REPORT.json",
-   "sha": "f2c889ca97185e8baae3e8c0c0edb6a7829a3a4aed028a6c6baefe85c03ddf6e",
-   "size": 2659,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_FINAL_REPORT.json"
+   "title": "KSR88_FINAL_REPORT.json",
+   "sha": "c64b4054739cc29494bf079eae5f66bddb0ba8a1d22fbea0c7d39ca0fcae1cc3",
+   "size": 2712,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_FINAL_REPORT.json"
   },
   {
-   "id": "KSR87_FINAL_REPORT",
+   "id": "KSR88_FINAL_REPORT",
    "kind": "report",
-   "title": "KSR87_FINAL_REPORT.md",
-   "sha": "bd6e58240456458613f9f4b483fbba1bbf6be77a2e4290a50a4e0c2d046abac9",
-   "size": 1852,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_FINAL_REPORT.md"
+   "title": "KSR88_FINAL_REPORT.md",
+   "sha": "7fa53fa7f40480b7ce52d406756f83f6889095ff4380a6ca3a5f60bdf4c7b1ca",
+   "size": 2009,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_FINAL_REPORT.md"
   },
   {
-   "id": "KSR87_LINEAGE_AUDIT",
+   "id": "KSR88_IDENTITY",
    "kind": "data",
-   "title": "KSR87_LINEAGE_AUDIT.json",
-   "sha": "6a6846aa809739d52a47302fc8d8ef0d790b3abf218d01f3001264573f392ad5",
-   "size": 573,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_LINEAGE_AUDIT.json"
+   "title": "KSR88_IDENTITY.json",
+   "sha": "a04ea22f50cfdd8d2275f44e62de6952af08414ef33dedfdeb58114cdb4daac6",
+   "size": 4194,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_IDENTITY.json"
   },
   {
-   "id": "KSR87_OMEGA_SEAL",
+   "id": "KSR88_IDENTITY_TEST",
    "kind": "data",
-   "title": "KSR87_OMEGA_SEAL.json",
-   "sha": "5545b27d1c5929c4118abafae9847937582cab509dc31fea30034ba597ff9195",
-   "size": 574,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_OMEGA_SEAL.json"
+   "title": "KSR88_IDENTITY_TEST.json",
+   "sha": "6b7bd194c5872d3a4c5afb52b6e3c94f611d3bbcf5e695fcebc5bacbdd977e01",
+   "size": 525,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_IDENTITY_TEST.json"
   },
   {
-   "id": "KSR87_PREREGISTRATION",
+   "id": "KSR88_LINEAGE_AUDIT",
    "kind": "data",
-   "title": "KSR87_PREREGISTRATION.json",
-   "sha": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab",
-   "size": 8984,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_PREREGISTRATION.json"
+   "title": "KSR88_LINEAGE_AUDIT.json",
+   "sha": "164c39d2c00889a539a799821e37ae72e98209af1329937b100bb79f1a857f18",
+   "size": 454,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_LINEAGE_AUDIT.json"
   },
   {
-   "id": "KSR87_PREREGISTRATION",
-   "kind": "report",
-   "title": "KSR87_PREREGISTRATION.md",
-   "sha": "f6b03ea84c30d0c2febe4fa3903e0e94c2670411ea876f65ebaf4edb8cc0006f",
-   "size": 3018,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_PREREGISTRATION.md"
-  },
-  {
-   "id": "KSR87_PROBE_SWEEP",
+   "id": "KSR88_OMEGA_SEAL",
    "kind": "data",
-   "title": "KSR87_PROBE_SWEEP.json",
-   "sha": "cc0fce63fa52ad88c6ad822ca69ea18e2597865437cc9eccb1a1c34da04780d9",
-   "size": 726,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_PROBE_SWEEP.json"
+   "title": "KSR88_OMEGA_SEAL.json",
+   "sha": "fb08987ef129b6ad19dfb398483dcec250ecf8b518eb0382bf854d09e9bd4221",
+   "size": 407,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_OMEGA_SEAL.json"
   },
   {
-   "id": "seed_9501",
+   "id": "KSR88_POLY_RECOVERY",
    "kind": "data",
-   "title": "KSR87_RAW_RESULTS/seed_9501.json",
-   "sha": "3a322a43d7f16ffb75e38fdcbb7618c1dd0afc6a92f9d41183a28f176ba6cdd3",
-   "size": 19693,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_RAW_RESULTS/seed_9501.json"
+   "title": "KSR88_POLY_RECOVERY.json",
+   "sha": "1ceccbe6089ed70b4219cad95d6c15dea78549c5a5793ffe48d3dc8d9cc4d0b5",
+   "size": 2252,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_POLY_RECOVERY.json"
   },
   {
-   "id": "seed_9502",
+   "id": "KSR88_SPLIT_TRANSFER",
    "kind": "data",
-   "title": "KSR87_RAW_RESULTS/seed_9502.json",
-   "sha": "26361920a1b23a70421c45ac1ccfed1efeff3bf96d1dd25e13d38d92595964df",
-   "size": 18111,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_RAW_RESULTS/seed_9502.json"
-  },
-  {
-   "id": "seed_9503",
-   "kind": "data",
-   "title": "KSR87_RAW_RESULTS/seed_9503.json",
-   "sha": "eb613453a3d1a3ed66dd7fe4fb62f153d9c7cb899e37b2d43de4017944ab6bfd",
-   "size": 19370,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_RAW_RESULTS/seed_9503.json"
-  },
-  {
-   "id": "seed_9504",
-   "kind": "data",
-   "title": "KSR87_RAW_RESULTS/seed_9504.json",
-   "sha": "750a107c05bb55a152f93f33ecb675561611dc512e4dd1ab4cf20d92c92520e1",
-   "size": 19350,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_RAW_RESULTS/seed_9504.json"
-  },
-  {
-   "id": "seed_9505",
-   "kind": "data",
-   "title": "KSR87_RAW_RESULTS/seed_9505.json",
-   "sha": "f868fc4788ea32a649ce275245c13a8fb9e2d411a53894b34adccce4513121f5",
-   "size": 19155,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/KSR87_RAW_RESULTS/seed_9505.json"
+   "title": "KSR88_SPLIT_TRANSFER.json",
+   "sha": "604cc18094d0111e1fbc1c74f890801ff39f6611771c6bef6004e8bfefda4b29",
+   "size": 13359,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/KSR88_SPLIT_TRANSFER.json"
   },
   {
    "id": "MANIFEST",
    "kind": "report",
    "title": "MANIFEST.sha256",
-   "sha": "bd8eead24a7a427462a10f0159c7081ee751c83fed0a32877e0f4c2ccf9ee411",
-   "size": 1477,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/MANIFEST.sha256"
+   "sha": "8d6564a2ab3844e664f579952a546c75f573d37825f13b8e08cfd7ce6a1d7448",
+   "size": 814,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/MANIFEST.sha256"
   },
   {
    "id": "MERKLE_ROOT",
    "kind": "report",
    "title": "MERKLE_ROOT.txt",
-   "sha": "545c55093f2603ccd1300bf55907a36ce88da67bd98ef9c357dcfe63e7c85810",
+   "sha": "41d3801918a5dfdf85ed681e3b7ed27a5a52e8ad0923ea2166a7ceac793cf802",
    "size": 65,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/MERKLE_ROOT.txt"
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/MERKLE_ROOT.txt"
   },
   {
    "id": "VERIFICATION_RESULTS",
    "kind": "data",
    "title": "VERIFICATION_RESULTS.json",
-   "sha": "e032eb25b30db935ce6ef21d78a313a2d7a5398d776ad5f03ac4a17d97f499f6",
-   "size": 1099,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/VERIFICATION_RESULTS.json"
+   "sha": "f050b8e390d2ce4052cd6665138c16965e2cb97fd5c54bbe039d8fba33aecd2b",
+   "size": 717,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/VERIFICATION_RESULTS.json"
   },
   {
-   "id": "anthropic_check",
-   "kind": "data",
-   "title": "pilot/anthropic_check.json",
-   "sha": "3e3b7e3985b39e5910d76d3182ff08d69f8df903d9ba6f31be3bee2d247c09fa",
-   "size": 1237,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/pilot/anthropic_check.json"
-  },
-  {
-   "id": "pilot_raw",
-   "kind": "data",
-   "title": "pilot/pilot_raw.json",
-   "sha": "ccd5138c50c8692fac977a3d73f99805ccaa16014d0b7e02aa8cf47d70a0e170",
-   "size": 83654,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/pilot/pilot_raw.json"
-  },
-  {
-   "id": "pilot_summary",
-   "kind": "data",
-   "title": "pilot/pilot_summary.json",
-   "sha": "c7ebbf4df7533571e472bf3c3daadbfad6f60460839a56ca26a043a3d21528e5",
-   "size": 6717,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/pilot/pilot_summary.json"
-  },
-  {
-   "id": "prereg_sha256",
-   "kind": "report",
-   "title": "prereg_sha256.txt",
-   "sha": "7b0dcc0c7a6f73d97837194c87cb396a0af16bed45e8abe8e287ba2aa0e5b1c7",
-   "size": 65,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/prereg_sha256.txt"
-  },
-  {
-   "id": "verify_ksr87_offline",
+   "id": "verify_ksr88_offline",
    "kind": "code",
-   "title": "verify_ksr87_offline.py",
-   "sha": "a708f6fe1cc62a251b48729b655a53d7f171b213ddfe9fcd82d051fe0dcc6e86",
-   "size": 3214,
-   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr87/verify_ksr87_offline.py"
+   "title": "verify_ksr88_offline.py",
+   "sha": "aae1100c8203c8fe8db7c4bd5f0f409b764bba9a1caad5b968ba55309f21fb0e",
+   "size": 2686,
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/blob/main/record/ksr88/verify_ksr88_offline.py"
   }
  ],
  "integrity": {
-  "verifier": "verify_ksr87_offline.py \u2014 12/12 checks",
-  "manifest": "16 files, SHA-256",
-  "merkle": "0881b0d07c7a62cc8ba9066f89df3410d8953d6f107b4e43e639f7bbafc7ce58",
-  "seal": "OMEGA-000002020 (integrity only)"
+  "verifier": "verify_ksr88_offline.py \u2014 9/9 checks",
+  "manifest": "7 files, SHA-256",
+  "merkle": "e449a7070de69115d2db1c5707319749b9a0f696826cbed9e1799727c9fe3f78",
+  "seal": "OMEGA-000002021 (integrity only)"
  }
 }

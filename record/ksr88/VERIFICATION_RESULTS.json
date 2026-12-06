@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "n_checks": 9,
+ "n_passed": 9,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "poly_recovery_exact",
+   "ok": true,
+   "detail": "13"
+  },
+  {
+   "check": "split_admits_all",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "check": "transfer_at_chance",
+   "ok": true,
+   "detail": "0.227"
+  },
+  {
+   "check": "verdicts_follow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "external_pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

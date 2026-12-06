@@ -1,0 +1,174 @@
+{
+ "schema": "cain42.ksr88.polynomial_recovery.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "degree": 4,
+ "n_cases": 13,
+ "repaired": 13,
+ "repaired_exact": 13,
+ "by_domain": {
+  "Z5": {
+   "n": 13,
+   "mean_acc": 1.0,
+   "exact": 13
+  }
+ },
+ "rows": [
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "accuracy_unseen": 1.0,
+   "n_params": 35,
+   "consistent": true
+  }
+ ],
+ "rate": 1.0
+}

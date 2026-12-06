@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.ksr88.composed_recovery.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "method": "joint operator recovery via cell-graph colouring; scored on unobserved carrier points",
+ "groups": [],
+ "summary": {
+  "groups": 0,
+  "mean_unseen_accuracy": null,
+  "groups_over_0_9": 0,
+  "groups_over_0_7": 0
+ }
+}

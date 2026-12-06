@@ -1,8 +1,35 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T15:27:08+00:00",
+ "updated": "2026-12-06T15:38:03+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T15:38:03+00:00",
+   "ksr": "KSR-88",
+   "mission": "compact operator recovery and identity",
+   "hypothesis": "a low-degree polynomial recovers the composed operator",
+   "experiment_id": "ksr88-poly",
+   "prereg_sha256": null,
+   "tasks": 27,
+   "primary_results": {
+    "repaired_exact": 13,
+    "n": 13,
+    "admitted": 8,
+    "transfer": 0.227,
+    "identity": 0.266
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "no cross-task transfer",
+    "no identity under permutation"
+   ],
+   "verification": "9/9 offline",
+   "url": "https://cainstudio.github.io/cain42-rsi-portal/",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T15:27:08+00:00",

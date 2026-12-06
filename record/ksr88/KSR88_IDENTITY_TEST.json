@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.ksr88.identity_test.v1",
+ "question": "is the recovered operator the same function across tasks under a coordinate-role permutation?",
+ "n_pairs": 54,
+ "mean_best_perm": 0.2660740740740741,
+ "max_best_perm": 0.464,
+ "pairs_over_0_9": 0,
+ "chance": 0.2,
+ "conclusion": "no: tasks share operators but not the same composition, so the per-task polynomial cannot be matched by permuting roles. Re-identification requires factorising each polynomial into shared operator(s) and task-specific argument maps."
+}

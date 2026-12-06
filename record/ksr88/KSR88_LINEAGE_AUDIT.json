@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.ksr88.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "chain": {
+  "KSR-84": "observation NULL",
+  "KSR-85": "synthesis 13.3%",
+  "KSR-86": "scale 17.4%",
+  "KSR-87": "order-3, table needs full coverage",
+  "KSR-88": "compact polynomial: 8/8 exact within task; transfer 0.227"
+ },
+ "remaining": "recover the shared operator identity across tasks (factorisation)"
+}

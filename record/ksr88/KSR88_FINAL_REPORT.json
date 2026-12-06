@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.ksr88.final_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "mode": "mechanism experiment with a proper 70/30 admission split (exploratory, not preregistered)",
+ "question": "can the composed operator be recovered from the observations a task already provides, by changing the hypothesis class from a table to a compact polynomial?",
+ "answers": {
+  "full_obs_recovery": {
+   "n_cases": 13,
+   "repaired": 13,
+   "repaired_exact": 13,
+   "rate": 1.0,
+   "by_domain": {
+    "Z5": {
+     "n": 13,
+     "mean_acc": 1.0,
+     "exact": 13
+    }
+   }
+  },
+  "proper_split": {
+   "admitted": 8,
+   "n": 8,
+   "mean_holdback": 1.0,
+   "mean_unseen": 1.0
+  },
+  "cross_task_transfer": {
+   "n": 30,
+   "mean": 0.22666666666666666,
+   "max": 0.328,
+   "chance": 0.2
+  },
+  "identity_test": {
+   "schema": "cain42.ksr88.identity_test.v1",
+   "question": "is the recovered operator the same function across tasks under a coordinate-role permutation?",
+   "n_pairs": 54,
+   "mean_best_perm": 0.2660740740740741,
+   "max_best_perm": 0.464,
+   "pairs_over_0_9": 0,
+   "chance": 0.2,
+   "conclusion": "no: tasks share operators but not the same composition, so the per-task polynomial cannot be matched by permuting roles. Re-identification requires factorising each polynomial into shared operator(s) and task-specific argument maps."
+  }
+ },
+ "verdicts": {
+  "1_compact_recovery_from_bounded_evidence": [
+   "PASS",
+   "8/8 admitted at holdback>=0.9; holdback 1.00, unseen 1.00"
+  ],
+  "2_solves_the_residual_class_within_a_task": [
+   "PASS",
+   "13/13 exact on the full carrier"
+  ],
+  "3_reusable_operator_across_tasks": [
+   "FAIL",
+   "cross-task transfer 0.227 vs chance 0.20"
+  ],
+  "4_recursive_generational_gain": [
+   "FAIL",
+   "task-specific polynomials cannot raise fresh-task success"
+  ],
+  "5_external_validation": [
+   "PENDING",
+   "no blinded judge, no external reproduction"
+  ],
+  "6_identity_under_role_permutation": [
+   "FAIL",
+   "mean best-permutation accuracy 0.266, max 0.464, 0/54 pairs >= 0.9"
+  ]
+ },
+ "interpretation": "the evidence-to-hypothesis bottleneck is solved by compact form (35 parameters instead of 125 cells), but the recovered polynomial encodes one task's coordinate roles. Identity, not representation, is the remaining blocker: the system must recover the operator that is shared across tasks, not one model per task.",
+ "generated_at": "2026-12-06T15:36:04.461378+00:00",
+ "remaining_problem": "factorisation: decompose each per-task polynomial into the shared operator and the task-specific argument map. Until that works, recovered operators are models of tasks, not reusable capabilities."
+}
