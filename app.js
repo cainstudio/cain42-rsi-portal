@@ -285,10 +285,11 @@
         dim: d.arm !== "SYNTH" && d.arm !== "HUMAN"
       })), { ymax: Math.max(0.05, ...DATA.synthesis.map(d => d.zero_rate)) * 1.3 });
       const s = DATA.synthesis.find(d => d.arm === "SYNTH");
+      const bar = DATA.bar ? (DATA.bar * 100).toFixed(0) + "%" : "50%";
       $("#synth-note").textContent =
-        `Zero-class repair: SYNTH ${(s.zero_rate * 100).toFixed(1)}% · every fixed-action control 0.0%. ` +
-        `Random constructors and shuffled evidence also repair nothing, so the effect is the synthesized operator, ` +
-        `not extra compute. Held-out success barely moves (${s.held.toFixed(3)}).`;
+        `Hard-class repair: SYNTH ${(s.zero_rate * 100).toFixed(1)}% against a pre-registered ${bar} bar. ` +
+        `Held-out ${s.held.toFixed(3)}; the hand-written rule is not beaten. Scaling the basis raises repair, ` +
+        `but the residual failures need a new operator family, not a larger search.`;
     }
     if (DATA.diagnostics) {
       const diag = DATA.diagnostics.filter(d => d.arm !== "ORACLE");

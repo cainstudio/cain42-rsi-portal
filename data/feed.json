@@ -1,8 +1,43 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T14:10:00+00:00",
+ "updated": "2026-12-06T15:07:47+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T15:07:47+00:00",
+   "ksr": "KSR-86",
+   "mission": "scaled action synthesis",
+   "hypothesis": "repairing \u226550% of the hard class moves held-out capability and beats the human rule",
+   "experiment_id": "ksr86-scale",
+   "prereg_sha256": "041cdc008476cd47d86b0284d0acd48253cd5976dbf892d6698599312ccc072a",
+   "seeds": 10,
+   "arms": [
+    "NO_SYNTH",
+    "SYNTH",
+    "HUMAN",
+    "RANDOM_SYNTH"
+   ],
+   "primary_results": {
+    "repair_rate": 0.173510101010101,
+    "bar": 0.5,
+    "held_out_vs_no_synth": 0.024166666666666652,
+    "holm": 0.05849984232472797,
+    "vs_human": -0.0050000000000000044,
+    "vs_human_p": 0.11137324638262784
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "50% bar missed (17.4%)",
+    "human rule not beaten",
+    "held-out below bar"
+   ],
+   "verification": "18/18 offline; tamper 7/7 rejected",
+   "url": "https://cainstudio.github.io/cain42-rsi-portal/",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T14:10:00+00:00",
