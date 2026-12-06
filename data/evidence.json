@@ -777,7 +777,7 @@
  "integrity": {
   "verifier": "verify_ksr83_offline.py \u2014 22/22 checks",
   "manifest": "24 files, SHA-256",
-  "merkle": "68a153f6dae6d6755a848162526758b07088fee85c2649111c9f5385e9a6a0c4",
+  "merkle": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
   "seal": "OMEGA-000002016 (integrity only)"
  }
 }

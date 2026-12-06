@@ -16,7 +16,7 @@
   {
    "check": "merkle_root",
    "ok": true,
-   "detail": "68a153f6dae6d6755a848162526758b07088fee85c2649111c9f5385e9a6a0c4"
+   "detail": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80"
   },
   {
    "check": "prereg_sha256",
