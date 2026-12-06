@@ -1,8 +1,33 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T15:38:03+00:00",
+ "updated": "2026-12-06T15:46:03+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T15:46:03+00:00",
+   "ksr": "KSR-89",
+   "mission": "factorisation / operator identity",
+   "hypothesis": "the shared operator can be recovered from per-task polynomials",
+   "experiment_id": "ksr89-factorisation",
+   "prereg_sha256": null,
+   "tasks": 5,
+   "primary_results": {
+    "argument_isolation": "PASS",
+    "identity_matches": "0/3"
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "shared identity not recovered",
+    "no reusable operator",
+    "no recursive gain"
+   ],
+   "verification": "record sealed",
+   "url": "https://github.com/cainstudio/cain42-ksr89",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T15:38:03+00:00",
