@@ -1,0 +1,54 @@
+{
+ "merkle_root": "68a153f6dae6d6755a848162526758b07088fee85c2649111c9f5385e9a6a0c4",
+ "files_in_manifest": 24,
+ "verifier_rc": 0,
+ "verifier": "22/22 checks passed",
+ "tamper": [
+  {
+   "case": "raw_value_edit",
+   "file": "confirm/confirm.jsonl",
+   "rejected": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "case": "statistics_n_edit",
+   "file": "KSR83_STATISTICS.json",
+   "rejected": true,
+   "detail": "20/22 checks passed"
+  },
+  {
+   "case": "prereg_sesoi_edit",
+   "file": "KSR83_PREREGISTRATION.json",
+   "rejected": true,
+   "detail": "20/22 checks passed"
+  },
+  {
+   "case": "verdict_edit",
+   "file": "KSR83_FINAL_REPORT.json",
+   "rejected": true,
+   "detail": "20/22 checks passed"
+  },
+  {
+   "case": "cost_edit",
+   "file": "KSR83_COST_LEDGER.json",
+   "rejected": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "case": "rehashed_manifest",
+   "file": "KSR83_STATISTICS.json",
+   "rejected": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "case": "rehashed_raw_edit",
+   "file": "confirm/confirm.jsonl",
+   "rejected": true,
+   "detail": "20/22 checks passed"
+  }
+ ],
+ "charts": [
+  "contrasts.svg",
+  "generational-success.svg"
+ ]
+}

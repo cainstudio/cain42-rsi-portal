@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.rsi.daily_feed.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "updated": "2026-12-06T12:35:42+00:00",
+ "entries": [
+  {
+   "date": "2026-12-06",
+   "ksr": "KSR-83",
+   "title": "Certified invention and the measured limits of recursive meta-improvement",
+   "verdict": "PARTIAL",
+   "headline": {
+    "1_autonomous_primitive_invention": {
+     "verdict": "PASS",
+     "evidence": "certified out-of-closure primitives admitted in 16/16 seeds (threshold 90%); every admitted table checked exactly against enumerated Cl_2(B)"
+    },
+    "2_new_object_level_capability": {
+     "verdict": "PASS",
+     "evidence": "late-generation held-out success FULL 0.441 vs NO_INHERITANCE 0.043, diff +0.398"
+    },
+    "3_failure_directed_invention": {
+     "verdict": "PARTIAL",
+     "evidence": "vs NO_DIAGNOSIS +0.435 (p_holm 1.7719619266071713e-08); vs SHUFFLED_FAILURE_MEMORY +0.016 (p_holm 1.0)"
+    },
+    "4_research_efficiency_improvement": {
+     "verdict": "FAIL",
+     "evidence": "cost per admitted primitive FULL 89,138,852 vs frozen 77,954,651; ratio 1.143 (rule <= 0.8)"
+    },
+    "5_second_order_meta_improvement": {
+     "verdict": "FAIL",
+     "evidence": "BLOCKED BY DESIGN: G0a headroom +0.0069 < 0.10 SESOI on the calibration seeds, over two independent procedure spaces (completion x pooling; completion x probe allocation). A confirmatory meta test with no headroom cannot distinguish improvement from noise, and was preregistered as BLOCKED rather than run. This is a failure to demonstrate, not evidence of absence."
+    },
+    "6_knowledge_inheritance": {
+     "verdict": "PASS",
+     "evidence": "object-level inheritance is causal only insofar as FULL > NO_INHERITANCE; strategy inheritance (H4) is BLOCKED by the same no-headroom gate as demand 5"
+    },
+    "7_cross_domain_transfer": {
+     "verdict": "FAIL",
+     "evidence": "S3 far transfer (empty object library): FULL 0.544 vs META_FROZEN_BEST 0.591, diff -0.047"
+    },
+    "8_generational_compounding": {
+     "verdict": "FAIL",
+     "evidence": "late-early FULL -0.225 (95% CI [-0.2841731849351054, -0.16634764839822797]); vs RESET_META +0.020"
+    },
+    "9_anti_plateau_effectiveness": {
+     "verdict": "PARTIAL",
+     "evidence": "plateau detected (no meta headroom, KSR-81 and KSR-83 calibration); a new pre-declared axis (active probe allocation) was implemented and evaluated; it did not produce headroom either (G0a 0.0069). The mechanism works as a detector and falsifier, not as a plateau-breaker."
+    },
+    "10_reliability": {
+     "verdict": "PASS",
+     "evidence": "160 lineages completed; no seed dropped after freeze; every admitted primitive is exact-checked by construction (admission requires outside-Cl_2(B)); false admissions recorded: 0"
+    },
+    "11_independent_novelty_validation": {
+     "verdict": "PENDING",
+     "evidence": "no blinded external novelty judge has scored these primitives; internal exact novelty is not external validation"
+    },
+    "12_independent_reproduction": {
+     "verdict": "PENDING",
+     "evidence": "record-level offline verifier runs here; no third party has reproduced the run. Engine source withheld from the public bundle under the standing owner directive."
+    }
+   },
+   "url": "https://github.com/cainstudio/cain42-ksr83"
+  },
+  {
+   "date": "2026-12-06",
+   "ksr": "KSR-81",
+   "title": "Autonomous invention and meta-improvement confirmatory",
+   "verdict": "PARTIAL",
+   "headline": "P1 +0.256, P5 meta vs frozen 0.000 (INVALID_NO_HEADROOM)",
+   "url": "https://github.com/cainstudio/cain42-rsi-evidence"
+  },
+  {
+   "date": "2026-12-05",
+   "ksr": "KSR-80",
+   "title": "Open-ended intelligence improvement portfolio",
+   "verdict": "NOT ISSUED",
+   "headline": "META_FROZEN beat the evolving portfolio; open-synthesis confirm not completed",
+   "url": "https://github.com/cainstudio/cain42-rsi-evidence"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+# CAIN-42 · RSI Live Evidence Portal
+
+Interactive, dependency-free evidence portal for CAIN-42's recursive self-improvement research.
+Every number on the page is generated from the sealed KSR-83 record; nothing is typed by hand.
+
+**Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+## What is live here
+
+| surface | what it shows |
+|---|---|
+| Overview | generational held-out success per arm, preregistered contrasts with Holm correction, invention and transfer panels |
+| Verdicts | twelve separate verdicts, each with its evidence chain and its failure mode |
+| Charts | late-generation bars with 95% CI, compounding deltas, transfer heatmap, plateau/headroom history |
+| Evidence | every artifact with its SHA-256, filterable and sortable |
+| Toolbox | paired t-test, Holm–Bonferroni, power/MDE, SHA-256 verifier, raw lineage JSONL explorer — all client-side |
+
+The hero animation is the loop the mission is about:
+`DISCOVER → DIAGNOSE → INVENT → VALIDATE → INHERIT → TRANSFER → IMPROVE → REPEAT`.
+
+## Data
+
+`data/evidence.json` is the only data file. It is produced by
+`scripts/evolution_ksr83_build.py` from `artifacts/ksr83/confirm/confirm.jsonl` — the raw per-seed
+lineages, not a summary. `data/feed.json` is the daily evidence ledger.
+
+Refresh after a run:
+
+```bash
+python3 scripts/evolution_ksr83_build.py
+cp artifacts/ksr83/portal-data/evidence.json  <portal>/data/evidence.json
+```
+
+## Reproduce the numbers
+
+```bash
+python3 -I verify_ksr83_offline.py .      # record-level verifier: 18 checks, stdlib only
+```
+
+The verifier recomputes every primary contrast from the raw curves, the Holm correction, the pass
+rule, the invention rate, the cost totals and the verdict logic. It does not re-execute the engine
+(engine source is withheld under the owner directive), so it cannot re-derive a table's behaviour,
+and it does not establish external novelty.
+
+## Honest limits
+
+- Novelty is **internal and exact** (outside the enumerated frozen clone). No blinded external judge.
+- Second-order meta-improvement is **not established**: two independent procedure spaces showed no
+  headroom, so the confirmatory meta test was preregistered as BLOCKED rather than run.
+- Independent reproduction is **PENDING**.
+- No AGI, Level E, or open-ended-intelligence claim is made anywhere on this site.
+
+## Local
+
+```bash
+python3 -m http.server 8080
+# open http://localhost:8080
+```
+
+MIT-licensed code, CC-BY-4.0 evidence.
