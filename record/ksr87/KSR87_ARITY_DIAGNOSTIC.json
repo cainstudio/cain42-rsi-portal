@@ -1,0 +1,341 @@
+{
+ "schema": "cain42.ksr87.arity_diagnostic.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "salt": "ksr87-arity",
+ "n_tasks": 31,
+ "summary": {
+  "n": 31,
+  "arity_2": {
+   "n": 31,
+   "expressible": 0,
+   "rate": 0.0
+  },
+  "arity_3": {
+   "n": 31,
+   "expressible": 31,
+   "rate": 1.0
+  },
+  "binary_synth": {
+   "n": 31,
+   "repaired": 0,
+   "rate": 0.0
+  }
+ },
+ "tasks": [
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "tid": "Z5:2:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "tid": "Z5:2:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "tid": "Z5:2:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "tid": "Z5:3:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "tid": "Z5:3:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 2,
+   "tid": "LAT5:2:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 2,
+   "tid": "LAT5:2:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 3,
+   "tid": "Z5:3:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 3,
+   "tid": "LAT5:3:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 3,
+   "tid": "LAT5:3:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 1,
+   "tid": "Z5:1:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "tid": "Z5:2:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 2,
+   "tid": "LAT5:2:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 3,
+   "tid": "LAT5:3:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 1,
+   "tid": "LAT5:1:train:2",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "Z5",
+   "gen": 2,
+   "tid": "Z5:2:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 2,
+   "tid": "LAT5:2:train:0",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 3,
+   "tid": "LAT5:3:train:1",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  },
+  {
+   "domain": "LAT5",
+   "gen": 3,
+   "tid": "LAT5:3:train:3",
+   "binary_synth": false,
+   "arity": {
+    "2": false,
+    "3": true
+   }
+  }
+ ],
+ "interpretation": {
+  "arity_k": "fraction of residual tasks that factor through some k raw coordinates",
+  "binary_synth": "fraction the KSR-85/86 synthesized 2-ary operator actually reproduces",
+  "consequence": "if no k < carrier arity factors, the class needs composed arguments; operator invention over raw coordinates cannot recover it by construction"
+ }
+}

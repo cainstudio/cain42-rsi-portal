@@ -1,8 +1,36 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T15:07:47+00:00",
+ "updated": "2026-12-06T15:27:08+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T15:27:08+00:00",
+   "ksr": "KSR-87",
+   "mission": "operator arity",
+   "hypothesis": "higher-arity operators recover the residual class",
+   "experiment_id": "ksr87-arity",
+   "prereg_sha256": null,
+   "seeds": 4,
+   "tasks": 31,
+   "primary_results": {
+    "2ary_rate": 0.0,
+    "3ary_rate": 1.0,
+    "admitted_40_probes": 0,
+    "acc_40": 0.8580000000000001,
+    "coverage_60": 0.9759999999999996
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "no bounded-evidence admission",
+    "admission requires ~98% coverage = memorisation"
+   ],
+   "verification": "12/12 offline",
+   "url": "https://cainstudio.github.io/cain42-rsi-portal/",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T15:07:47+00:00",

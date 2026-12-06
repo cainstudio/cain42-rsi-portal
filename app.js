@@ -285,11 +285,11 @@
         dim: d.arm !== "SYNTH" && d.arm !== "HUMAN"
       })), { ymax: Math.max(0.05, ...DATA.synthesis.map(d => d.zero_rate)) * 1.3 });
       const s = DATA.synthesis.find(d => d.arm === "SYNTH");
-      const bar = DATA.bar ? (DATA.bar * 100).toFixed(0) + "%" : "50%";
+      const bar = DATA.bar ? (DATA.bar * 100).toFixed(0) + "%" : "90%";
       $("#synth-note").textContent =
-        `Hard-class repair: SYNTH ${(s.zero_rate * 100).toFixed(1)}% against a pre-registered ${bar} bar. ` +
-        `Held-out ${s.held.toFixed(3)}; the hand-written rule is not beaten. Scaling the basis raises repair, ` +
-        `but the residual failures need a new operator family, not a larger search.`;
+        `KSR-87: full-carrier accuracy ${(s.zero_rate * 100).toFixed(1)}% against a ${bar} admission gate, by probe budget. ` +
+        `The residual tasks are order-3 (0/31 factor through two coordinates, 31/31 through three). Admission is reached ` +
+        `only at ~98% table coverage — that is memorisation of the task carrier, not a reusable invention.`;
     }
     if (DATA.diagnostics) {
       const diag = DATA.diagnostics.filter(d => d.arm !== "ORACLE");

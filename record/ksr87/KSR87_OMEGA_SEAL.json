@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.ksr87.omega_seal_record.v1",
+ "seal_label": "OMEGA-000002020",
+ "verdict": "ALLOWED (integrity only)",
+ "sealed_at": "2026-12-06T15:26:11.232854+00:00",
+ "bundle": "artifacts/ksr87",
+ "bundle_merkle_root": "0881b0d07c7a62cc8ba9066f89df3410d8953d6f107b4e43e639f7bbafc7ce58",
+ "artifact_merkle_root": "0881b0d07c7a62cc8ba9066f89df3410d8953d6f107b4e43e639f7bbafc7ce58",
+ "manifest_files": 16,
+ "verifier": "verify_ksr87_offline.py",
+ "tamper": "not run (exploratory diagnostic)",
+ "means": "Integrity of the record at sealing time; not scientific truth."
+}

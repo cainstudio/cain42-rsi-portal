@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.ksr87.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "chain": {
+  "KSR-83": "invention+inheritance PASS; meta/efficiency/compounding FAIL",
+  "KSR-84": "observability NULL; 0/116 repaired",
+  "KSR-85": "synthesis 13.3%; held-out +0.014 n.s.",
+  "KSR-86": "scaled synthesis 17.4%; three bars missed",
+  "KSR-87": "residual class is order-3; learnable only by ~full coverage = memorisation"
+ },
+ "bottleneck": "evidence-to-hypothesis ratio: order-k operator needs ~m^k observations"
+}
