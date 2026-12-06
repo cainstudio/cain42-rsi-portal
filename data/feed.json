@@ -1,8 +1,35 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T15:46:03+00:00",
+ "updated": "2026-12-06T16:07:52+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T16:07:52+00:00",
+   "ksr": "KSR-90",
+   "mission": "joint factorisation",
+   "hypothesis": "one shared operator plus shared h explains the residual tasks",
+   "experiment_id": "ksr90-joint",
+   "prereg_sha256": null,
+   "tasks": 8,
+   "primary_results": {
+    "shared_operator": "1/8",
+    "oracle_projection": "0/8",
+    "oracle_affine": "0/8",
+    "correction": "true structure is h(U,V) with both arguments latent"
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "no shared operator",
+    "premise wrong",
+    "true RSI not established"
+   ],
+   "verification": "record sealed",
+   "url": "https://github.com/cainstudio/cain42-ksr90",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T15:46:03+00:00",
