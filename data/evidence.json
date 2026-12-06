@@ -481,46 +481,46 @@
  "invention": [
   {
    "arm": "COMPUTE_2X_NONRECURSIVE",
-   "rate": 1.0
+   "value": 22.9375
   },
   {
    "arm": "FULL_RECURSIVE_META",
-   "rate": 1.0
+   "value": 17.75
   },
   {
    "arm": "HUMAN_DESIGNED_META",
-   "rate": 1.0
+   "value": 16.3125
   },
   {
    "arm": "META_FROZEN_BEST",
-   "rate": 1.0
+   "value": 16.875
   },
   {
    "arm": "META_FROZEN_DEFAULT",
-   "rate": 1.0
+   "value": 16.875
   },
   {
    "arm": "NO_DIAGNOSIS",
-   "rate": 1.0
+   "value": 2.625
   },
   {
    "arm": "NO_INHERITANCE",
-   "rate": 1.0
+   "value": 15.8125
   },
   {
    "arm": "RANDOM_META_CHANGE",
-   "rate": 1.0
+   "value": 17.375
   },
   {
    "arm": "RESET_META",
-   "rate": 1.0
+   "value": 16.4375
   },
   {
    "arm": "SHUFFLED_FAILURE_MEMORY",
-   "rate": 1.0
+   "value": 18.8125
   }
  ],
- "invention_note": "share of seeds with >=1 exactly certified out-of-closure primitive",
+ "invention_note": "mean exactly-certified admissions per seed",
  "cost": [
   {
    "arm": "COMPUTE_2X_NONRECURSIVE",

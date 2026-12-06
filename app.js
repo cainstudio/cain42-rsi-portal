@@ -275,8 +275,8 @@
     }
     if (DATA.invention) {
       barChart($("#chart-invent"), DATA.invention.map((d, i) => ({
-        label: d.arm.replaceAll("_", " ").slice(0, 12), value: d.rate, color: PALETTE[i % PALETTE.length]
-      })), { ymax: 1 });
+        label: d.arm.replaceAll("_", " ").slice(0, 12), value: d.value ?? d.rate, color: PALETTE[i % PALETTE.length]
+      })), {});
       $("#note-invent").textContent = DATA.invention_note || "";
     }
     if (DATA.cost) {
