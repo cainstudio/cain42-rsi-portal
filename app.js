@@ -221,11 +221,14 @@
     const host = $("#contrast-list"); host.innerHTML = "";
     (DATA.contrasts || []).forEach(c => {
       const d = document.createElement("div"); d.className = "row";
-      const tag = c.status === "BLOCKED" ? "null" : (c.pass ? "pass" : "fail");
-      const detail = c.status === "BLOCKED"
-        ? `<span class="d">${c.note || "blocked"}</span>`
-        : `<span class="d">${fmt(c.diff, 3)} · p=${c.p_holm == null ? "—" : c.p_holm.toExponential(1)}</span>`;
-      d.innerHTML = `<span class="nm">${c.name}</span>${detail}<span class="tag ${tag}">${c.status === "BLOCKED" ? "BLOCKED" : (c.pass ? "PASS" : "FAIL")}</span>`;
+      const secondary = c.role === "secondary_ungated";
+      const tag = secondary ? "null" : (c.pass ? "pass" : "fail");
+      const label = secondary ? "SECONDARY" : (c.pass ? "PASS" : "FAIL");
+      const pm = c.p == null ? "—" : c.p.toExponential(1);
+      const detail = secondary
+        ? `<span class="d">${fmt(c.diff, 3)} · p=${pm} · ungated</span>`
+        : `<span class="d">${fmt(c.diff, 3)} · p_holm=${c.p_holm == null ? "—" : c.p_holm.toExponential(1)}</span>`;
+      d.innerHTML = `<span class="nm">${c.name}</span>${detail}<span class="tag ${tag}">${label}</span>`;
       host.appendChild(d);
     });
     if (!(DATA.contrasts || []).length) host.innerHTML = `<div class="note">Contrasts pending: confirmatory run in progress.</div>`;

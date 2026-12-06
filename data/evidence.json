@@ -122,63 +122,81 @@
    "diff": 0.3984375,
    "p_holm": 1.938524589564009e-07,
    "pass": true,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 3.230874315940015e-08
   },
   {
    "name": "H2a_failure_directed_vs_no_diagnosis",
    "diff": 0.43489583333333337,
    "p_holm": 1.7719619266071713e-08,
    "pass": true,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 2.5313741808673875e-09
   },
   {
    "name": "H2b_failure_directed_vs_shuffled_memory",
    "diff": 0.015624999999999997,
    "p_holm": 1.0,
    "pass": false,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.7124819418059274
   },
   {
    "name": "H3_meta_vs_frozen_best",
    "diff": -0.020833333333333308,
    "p_holm": null,
    "pass": null,
-   "status": "OK"
+   "status": "OK",
+   "role": "secondary_ungated",
+   "p": 0.6289005701702904
   },
   {
    "name": "H4_strategy_inheritance_vs_reset",
    "diff": 0.050781250000000014,
    "p_holm": null,
    "pass": null,
-   "status": "OK"
+   "status": "OK",
+   "role": "secondary_ungated",
+   "p": 0.2885699162126548
   },
   {
    "name": "H5_not_compute_vs_2x",
    "diff": -0.08854166666666664,
    "p_holm": 0.34547199537739315,
    "pass": false,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.08636799884434829
   },
   {
    "name": "H6_far_transfer_vs_frozen",
    "diff": -0.04687500000000001,
    "p_holm": 0.9566166559280465,
    "pass": false,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.31887221864268217
   },
   {
    "name": "H7a_compounding_late_minus_early",
    "diff": -0.22526041666666669,
    "p_holm": 3.4231463352369638e-06,
    "pass": false,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 6.846292670473927e-07
   },
   {
    "name": "H7b_compounding_vs_reset",
    "diff": 0.019531250000000007,
    "p_holm": 1.0,
    "pass": false,
-   "status": "OK"
+   "status": "OK",
+   "role": "preregistered_primary",
+   "p": 0.6571907753204926
   }
  ],
  "arms": {
