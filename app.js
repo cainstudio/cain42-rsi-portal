@@ -279,6 +279,23 @@
       })), {});
       $("#note-invent").textContent = DATA.invention_note || "";
     }
+    if (DATA.diagnostics) {
+      const diag = DATA.diagnostics.filter(d => d.arm !== "ORACLE");
+      barChart($("#chart-diag"), diag.map((d, i) => ({
+        label: d.arm.replaceAll("_", " "), value: d.repair_rate, color: PALETTE[i % PALETTE.length]
+      })), { ymax: 1 });
+      const rs = (DATA.repair_reasons || []).map(r => `${r.reason.replaceAll("_", " ")}: ${r.n} tried, ${(r.rate * 100).toFixed(0)}% repaired`).join(" · ");
+      $("#diag-reasons").textContent = "Repair rate by failure reason — " + rs +
+        ". The dominant class is never repaired by any available action.";
+    }
+    if (DATA.reconciliation) {
+      const r = DATA.reconciliation;
+      const ratio = (r.eval_ops_full / r.eval_ops_human).toFixed(1);
+      $("#recon").innerHTML = `
+        <div class="row"><span class="nm">FULL_RECURSIVE_META</span><span class="d">held ${r.ksr81r_full.toFixed(3)} · ${Math.round(r.eval_ops_full).toLocaleString()} ops</span></div>
+        <div class="row"><span class="nm">HUMAN_DESIGNED_META</span><span class="d">held ${r.ksr81r_human.toFixed(3)} · ${Math.round(r.eval_ops_human).toLocaleString()} ops</span></div>
+        <p class="note">The hand-written policy is better on score (p=${r.human_p.toExponential(1)}) and uses ${ratio}× less compute. KSR-83's headroom (${r.ksr83_headroom.toFixed(4)}) is the same fact in a different substrate: the learned policy has no advantage over a fixed rule. The two runs answer different questions and are not averaged.</p>`;
+    }
     if (DATA.cost) {
       scatter($("#chart-cost"), DATA.cost.map((c, i) => ({
         x: c.units / 1e6, y: c.per_discovery, label: c.arm.replaceAll("_", " ").slice(0, 8), color: PALETTE[i % PALETTE.length]

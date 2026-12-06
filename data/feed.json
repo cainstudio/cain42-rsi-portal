@@ -1,8 +1,70 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T12:35:42+00:00",
+ "updated": "2026-12-06T13:16:26+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T13:16:26+00:00",
+   "ksr": "KSR-84",
+   "mission": "recursive intelligence frontier",
+   "hypothesis": "richer failure observation identifies the mechanism and improves repair decisions",
+   "experiment_id": "ksr84-diagnostic",
+   "prereg_sha256": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a",
+   "seeds": 12,
+   "arms": [
+    "NO_REPAIR",
+    "COARSE",
+    "RICH",
+    "SHUFFLED",
+    "RANDOM",
+    "ORACLE(4)"
+   ],
+   "primary_results": {
+    "D1_rich_vs_no_repair": {
+     "diff": 0.0118,
+     "p": 0.6232133883909923,
+     "holm": 1.0,
+     "pass": false
+    },
+    "D2_rich_vs_random_repair": {
+     "diff": -0.0028,
+     "p": 0.8455446160692602,
+     "holm": 1.0,
+     "pass": false
+    },
+    "D3_rich_vs_shuffled_evidence": {
+     "diff": 0.0201,
+     "p": 0.2682261560822961,
+     "holm": 1.0,
+     "pass": false
+    },
+    "D4_rich_vs_coarse_held": {
+     "diff": -0.0069,
+     "p": 0.6638532325422088,
+     "holm": 1.0,
+     "pass": false
+    },
+    "D5_rich_vs_coarse_repair_rate": {
+     "diff": 0.0033,
+     "p": 0.7745634714914972,
+     "holm": 1.0,
+     "pass": false
+    }
+   },
+   "cost": {
+    "api_usd": 0.0,
+    "cpu_hours": 0.81
+   },
+   "failures": [
+    "observability null",
+    "oracle ceiling null",
+    "0/116 unrepairable class"
+   ],
+   "verification": "19/19 offline checks; tamper 7/7 rejected",
+   "url": "https://cainstudio.github.io/cain42-rsi-portal/",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "ksr": "KSR-83",

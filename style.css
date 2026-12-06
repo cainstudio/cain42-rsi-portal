@@ -86,3 +86,6 @@ table.ev a{color:var(--acc2)}
 footer{position:relative;z-index:2;border-top:1px solid var(--line);padding:18px 22px;display:flex;justify-content:space-between;
   font:600 10.5px/1.5 var(--mono);color:var(--dim);letter-spacing:.08em}
 @media(max-width:700px){footer{flex-direction:column;gap:6px}}
+
+.recon .row{margin-bottom:8px}
+.recon .row .d{float:none}
