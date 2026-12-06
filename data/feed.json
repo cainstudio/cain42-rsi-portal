@@ -1,8 +1,33 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T13:16:26+00:00",
+ "updated": "2026-12-06T13:32:38+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T13:32:38+00:00",
+   "ksr": "KSR-84R",
+   "mission": "engine-level reproduction",
+   "hypothesis": "KSR-81R re-executes from source",
+   "experiment_id": "ksr81r-engine-replay",
+   "prereg_sha256": null,
+   "seeds": 8,
+   "seeds_in_record": 40,
+   "arms": 16,
+   "primary_results": {
+    "arms_bit_identical": 15,
+    "arms_hash_dependent": 1,
+    "non_shuffled_mismatches": 0
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "SHUFFLED_FAILURE_MEMORY is not process-deterministic (hash seed)"
+   ],
+   "verification": "10/10 offline checks; 15/16 arms exact",
+   "url": "https://github.com/cainstudio/cain42-ksr81r-engine-replay"
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T13:16:26+00:00",
