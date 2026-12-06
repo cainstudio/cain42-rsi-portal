@@ -1,8 +1,61 @@
 {
  "schema": "cain42.rsi.daily_feed.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "updated": "2026-12-06T13:32:38+00:00",
+ "updated": "2026-12-06T14:10:00+00:00",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "utc": "2026-12-06T14:10:00+00:00",
+   "ksr": "KSR-85",
+   "mission": "action synthesis",
+   "hypothesis": "synthesizing a decomposition operator repairs the class that fixed actions never repair",
+   "experiment_id": "ksr85-synthesis",
+   "prereg_sha256": "10eea4ce3a97d6da9dbe58477bdaedd2f8b930aac8d16ba9d539bf9b69950006",
+   "seeds": 12,
+   "arms": [
+    "NO_SYNTH",
+    "SYNTH",
+    "HUMAN",
+    "RANDOM_SYNTH",
+    "SHUFFLED"
+   ],
+   "primary_results": {
+    "S1_synth_vs_no_synth": {
+     "diff": 0.0139,
+     "p": 0.05897821571600457,
+     "holm": 0.11795643143200914,
+     "pass": false
+    },
+    "S2_synth_vs_random_synth": {
+     "diff": 0.0104,
+     "p": 0.02802807458682512,
+     "holm": 0.08408422376047536,
+     "pass": false
+    },
+    "S3_synth_vs_human": {
+     "diff": -0.0007,
+     "p": 0.9209532315967397,
+     "holm": 0.9209532315967397,
+     "pass": false
+    },
+    "S4_zero_class_repair_vs_no_synth": {
+     "diff": 0.1335,
+     "p": 0.00018185989201150674,
+     "holm": 0.000727439568046027,
+     "pass": true
+    }
+   },
+   "cost": {
+    "api_usd": 0.0
+   },
+   "failures": [
+    "held-out gain +0.014 below SESOI",
+    "no compounding"
+   ],
+   "verification": "18/18 offline; tamper 7/7 rejected",
+   "url": "https://cainstudio.github.io/cain42-rsi-portal/",
+   "commit": null
+  },
   {
    "date": "2026-12-06",
    "utc": "2026-12-06T13:32:38+00:00",
