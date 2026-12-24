@@ -1,5 +1,7 @@
 # CAIN-42 · RSI Live Evidence Portal
 
+**On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot for reproducibility and evidence integrity, for the sixth audit in a row.** Grokbot is an external AI auditor working at our request. The certificates cover the audited releases, not this repository. The library and overall certificates are not granted yet. [Result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_10.md)
+
 Interactive, dependency-free evidence portal for CAIN-42's recursive self-improvement research.
 Every number on the page is generated from the sealed KSR-83 record; nothing is typed by hand.
 
