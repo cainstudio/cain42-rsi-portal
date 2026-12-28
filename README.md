@@ -1,6 +1,6 @@
 # CAIN-42 · RSI Live Evidence Portal
 
-**CAIN-42's work is real, and its open studies reproduce.** That is the finding of Scan 14 by Grokbot, an external AI auditor engaged and paid at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they could not be audited. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0. This is an AI-assisted review, **not** an independent scientific replication. A commissioned paid reviewer ([Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)) has published checks; these are paid, not independent. Second-order improvement: **NOT ESTABLISHED**.
+**CAIN-42's published numbers and test suites reproduce.** That is the finding of Scan 15 by Grokbot, an external AI auditor engaged and paid at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they were not tested. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, [signed engine run](https://zenodo.org/records/25246277), run output not public; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0. This is an AI-assisted review, **not** an independent scientific replication. A commissioned paid reviewer ([Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)) has published checks; these are paid, not independent. Second-order improvement: **NOT ESTABLISHED**.
 
 Interactive, dependency-free evidence portal for CAIN-42's recursive self-improvement research.
 Every number on the page is generated from the sealed KSR-83 record; nothing is typed by hand.
@@ -8,9 +8,9 @@ Every number on the page is generated from the sealed KSR-83 record; nothing is 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
-## RSI-X: the improver now improves its own search, 25 December 2026
+## RSI-X: first test of an improver that changes its own search, 25 December 2026
 
-**The loop now works on the improver itself.** Better search methods are proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
+**Exploratory. Second-order improvement: not shown.** New search methods were proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
 
 | Exploratory result, synthetic tasks | Gain in solver quality, 95% interval |
 |---|---|
