@@ -30,7 +30,7 @@ Run again in the same way: **16 of 16 seeds, 16 identical except timing, 0 diffe
 
 | Record | New verifier |
 |---|---|
-| Complete campaign | **PASS**, 41 of 41 checks |
+| Complete campaign | **PASS**, 43 of 43 checks |
 | Diagnostic record | **INCOMPLETE** |
 
 **Attacks:** 24 of 24 cases came out as they should ([results](KSR87_ATTACK_TEST_RESULTS.json)). The original verifier of the complete record accepted 7 of the 19 attacks we could run on it: extra seed, resealed; wrong seed number inside the file, resealed; two seed files swapped, Merkle root unchanged; unsealed file hidden in a folder called src; wrong preregistration, resealed; report replaced by a link, same bytes; report substituted, resealed. One reason: its Merkle root covers the file contents but not the file names.

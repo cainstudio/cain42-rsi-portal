@@ -5,8 +5,8 @@
   "record": "complete campaign",
   "missing_seeds": [],
   "signature": "NOT CHECKED",
-  "passed": 41,
-  "total": 41,
+  "passed": 43,
+  "total": 43,
   "failed": []
  },
  "exploratory_record": {
@@ -27,8 +27,8 @@
    9515
   ],
   "signature": "NOT CHECKED",
-  "passed": 16,
-  "total": 16,
+  "passed": 18,
+  "total": 18,
   "failed": []
  },
  "seeds_preregistered": 16,
