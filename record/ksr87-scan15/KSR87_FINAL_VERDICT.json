@@ -38,7 +38,9 @@
   9501,
   9502,
   9503,
-  9504
+  9504,
+  9505,
+  9506
  ],
  "seeds_rerun_different": [],
  "scientific_result": "NULL_OR_FAIL: 1 of 10 primary tests passed the preregistered bar",
