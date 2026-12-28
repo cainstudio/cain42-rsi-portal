@@ -90,6 +90,7 @@ def verify(folder):
             out[name] = {"verdict": "FAIL" if bad else pin["verdict"], "own_verifier": said, "reasons": bad[:5]}
         except Exception as e: out[name] = {"verdict": "FAIL", "own_verifier": "not run", "reasons": [repr(e)]}
     for p in sorted(folder.iterdir()):
+        if p.name.startswith((".", "__")) or p.suffix == ".pyc": continue          # not a record: caches and hidden files
         if p.name not in PINS and p.name not in TOOLS: out[p.name] = {"verdict": "FAIL", "own_verifier": "not run", "reasons": ["unknown item beside the records"]}
     return out
 
