@@ -1,6 +1,6 @@
 # CAIN-42 · RSI Live Evidence Portal
 
-**The evidence here is public and anyone can check it.** Latest audit: Scan 14 by Grokbot, an external AI auditor working at our request, 28 December 2026. Verdict: QUALIFIED. It recomputed the published numbers of our open studies and they matched; one study, repeated with new seeds, again showed a first-order gain. All of this is on our own synthetic tasks. It does not show what the private engine did, recursive self-improvement, or security against an attacker. Grokbot's certificates of 24 December 2026 cover only the versions audited then and are superseded. No library and no release is certified as secure. A commissioned paid reviewer ([Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)) has published checks; these are paid, not independent. **Independent external replications: 0.** AGI: **NOT ESTABLISHED**. Recursive self-improvement: **EXPERIMENTAL**. Second-order improvement: **NOT ESTABLISHED**.
+**The evidence here is public and anyone can check it.** Latest audit: Scan 14 by Grokbot, an external AI auditor working at our request, 28 December 2026. Verdict: QUALIFIED. It recomputed the published numbers of our open studies and they matched; one study, repeated with new seeds, again showed a first-order gain. All of this is on our own synthetic tasks. It does not show what the private engine did, recursive self-improvement, or security against an attacker. Grokbot's certificates of 24 December 2026 cover only the versions audited then and are superseded. Signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request). No library and no release is certified as secure. A commissioned paid reviewer ([Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)) has published checks; these are paid, not independent. **Independent external replications: 0.** AGI: **NOT ESTABLISHED**. Recursive self-improvement: **EXPERIMENTAL**. Second-order improvement: **NOT ESTABLISHED**.
 
 Interactive, dependency-free evidence portal for CAIN-42's recursive self-improvement research.
 Every number on the page is generated from the sealed KSR-83 record; nothing is typed by hand.
@@ -22,6 +22,11 @@ Every number on the page is generated from the sealed KSR-83 record; nothing is 
 
 Results and limits · All evidence · Every number · Pull request with CI
 <!-- RSIX-IMPROVER-2026-12-25:END -->
+
+## Check the sealed records
+    python3 -I record/verify_all.py
+
+Use this one, not only the verifiers inside the records: those trust the hash list next to them, so a changed file with a rewritten list passes. We found this ourselves on 28 December 2026. **KSR-87** now has its complete record; the older one next to it holds 4 of 16 planned seeds and is marked INCOMPLETE ([what happened](record/ksr87-scan15/KSR87_FORENSIC_REPORT.md)).
 
 ## What is live here
 

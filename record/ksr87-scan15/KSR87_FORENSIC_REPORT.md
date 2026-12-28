@@ -21,7 +21,7 @@ We did not go by its file name.
 2. We ran the frozen code again (its four files have the hashes written in the plan). Seed 9502 came out identical except for the timing fields.
 3. The run times stored in the seed files fit the three times above only if six seeds ran side by side, starting between 15:20:24 and 15:21:06. We tried 1 to 16 side by side. Six is the default of the original program.
 
-Run again in the same way: **4 of 16 seeds, 4 identical except timing, 0 different.** These copies were used for comparison only and replace nothing.
+Run again in the same way: **5 of 16 seeds, 5 identical except timing, 0 different.** These copies were used for comparison only and replace nothing.
 
 ## What we changed
 - `record/ksr87-complete/`: the complete sealed record, unchanged, with its original verifier.
