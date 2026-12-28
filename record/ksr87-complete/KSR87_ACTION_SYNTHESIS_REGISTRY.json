@@ -1,0 +1,404 @@
+{
+  "schema": "cain42.ksr87.action_synthesis_registry.v1",
+  "frozen_v0_manifest": {
+    "actions_v0": [
+      {
+        "admit_latent": false,
+        "completion": "const",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "const",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "symmetric",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "symmetric",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "poly",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "poly",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "rowcopy",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "rowcopy",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      }
+    ],
+    "actions_v0_sha256": "1af0177be9402dcf97789d98d46e3f796998ac36cfa1dec8dad2554b965fc569",
+    "n_frozen_actions": 8,
+    "total_dsl_space": 240
+  },
+  "n_seeds": 16,
+  "seeds_with_novel_operator_admitted": 12,
+  "total_novel_operator_admissions": 14,
+  "all_admitted_outside_v0": true,
+  "unique_synthesized_operators": [
+    {
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "outside_v0": true,
+      "count_seeds": 6
+    },
+    {
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "outside_v0": true,
+      "count_seeds": 6
+    },
+    {
+      "action_id": "2414c6145f1a",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "none",
+        "admit_latent": true
+      },
+      "outside_v0": true,
+      "count_seeds": 2
+    }
+  ],
+  "discovery_events": [
+    {
+      "seed": 9500,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "admitted",
+        true,
+        true
+      ],
+      "discovered_gen": 0,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:0:train:2",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9500,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        true,
+        true
+      ],
+      "discovered_gen": 1,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:1:train:2",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9501,
+      "action_id": "2414c6145f1a",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "none",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 2,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:2:train:1",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9502,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        true,
+        true
+      ],
+      "discovered_gen": 1,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:1:train:2",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9504,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 3,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:3:train:3",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9504,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "inside_frozen_closure",
+        false,
+        false
+      ],
+      "discovered_gen": 4,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:4:train:2",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9506,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        true,
+        true
+      ],
+      "discovered_gen": 1,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:1:train:0",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9508,
+      "action_id": "2414c6145f1a",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "none",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 2,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:2:train:3",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9510,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 2,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:2:train:2",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9511,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        true,
+        true
+      ],
+      "discovered_gen": 2,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:2:train:1",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9512,
+      "action_id": "258a75cc3237",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "rowcopy",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        true,
+        true
+      ],
+      "discovered_gen": 2,
+      "discovered_domain": "LAT5",
+      "discovered_task": "LAT5:2:train:0",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9513,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 3,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:3:train:0",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    },
+    {
+      "seed": 9514,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "inside_frozen_closure",
+        false,
+        false
+      ],
+      "discovered_gen": 4,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:4:train:0",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": false
+    },
+    {
+      "seed": 9515,
+      "action_id": "01aaf9361016",
+      "action": {
+        "decomp_stage": "fiber_agree_cluster",
+        "completion": "symmetric",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "context": [
+        "no_consistent_decomposition",
+        false,
+        false
+      ],
+      "discovered_gen": 3,
+      "discovered_domain": "Z5",
+      "discovered_task": "Z5:3:train:0",
+      "outside_v0": true,
+      "latent_admitted_on_discovery": true
+    }
+  ]
+}

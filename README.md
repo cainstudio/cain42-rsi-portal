@@ -23,6 +23,11 @@ Every number on the page is generated from the sealed KSR-83 record; nothing is 
 Results and limits · All evidence · Every number · Pull request with CI
 <!-- RSIX-IMPROVER-2026-12-25:END -->
 
+## Check the sealed records
+    python3 -I record/verify_all.py
+
+Use this one, not only the verifiers inside the records: those trust the hash list next to them, so a changed file with a rewritten list passes. We found this ourselves on 28 December 2026. **KSR-87** now has its complete record; the older one next to it holds 4 of 16 planned seeds and is marked INCOMPLETE ([what happened](record/ksr87-scan15/KSR87_FORENSIC_REPORT.md)).
+
 ## What is live here
 
 | surface | what it shows |

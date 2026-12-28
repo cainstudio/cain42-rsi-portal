@@ -1,0 +1,14 @@
+{
+  "schema": "cain42.ksr87.omega_seal_record.v1",
+  "seal_label": "OMEGA-000002042",
+  "verdict": "ALLOWED (integrity only)",
+  "sealed_at": "2026-12-06T15:45:38.291987+00:00",
+  "slug": "ksr87-latent-factor-action-synthesis-2026-12-06",
+  "bundle": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06",
+  "bundle_merkle_root": "ec13d1d5565cb97b4b0651911c22d7625bef478e8874f5270642a71759cea599",
+  "prereg_sha256": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab",
+  "manifest_files": 29,
+  "verifier": "verify_ksr87_offline.py: 17/17 checks passed",
+  "tamper": "10/10 rejected",
+  "means": "Integrity of the record at sealing time. Not external review, not scientific truth."
+}

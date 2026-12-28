@@ -1,0 +1,71 @@
+{
+  "schema": "cain42.ksr87.tamper_suite.v1",
+  "merkle_root": "ec13d1d5565cb97b4b0651911c22d7625bef478e8874f5270642a71759cea599",
+  "manifest_files": 29,
+  "clean_verifier_summary": "17/17 checks passed",
+  "rejected": 10,
+  "total": 10,
+  "all_rejected": true,
+  "cases": [
+    {
+      "case": "T01_raw_seed_metric_edit",
+      "rehashed_manifest": false,
+      "rejected": true,
+      "verifier_summary": "12/17 checks passed"
+    },
+    {
+      "case": "T02_statistics_diff_inflation",
+      "rehashed_manifest": false,
+      "rejected": true,
+      "verifier_summary": "15/17 checks passed"
+    },
+    {
+      "case": "T03_prereg_sesoi_weakening",
+      "rehashed_manifest": false,
+      "rejected": true,
+      "verifier_summary": "15/17 checks passed"
+    },
+    {
+      "case": "T04_merkle_root_corruption",
+      "rehashed_manifest": false,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    },
+    {
+      "case": "T05_unlisted_rogue_file",
+      "rehashed_manifest": false,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    },
+    {
+      "case": "T06_rehashed_raw_seed_inflation",
+      "rehashed_manifest": true,
+      "rejected": true,
+      "verifier_summary": "13/17 checks passed"
+    },
+    {
+      "case": "T07_rehashed_statistics_p_hack",
+      "rehashed_manifest": true,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    },
+    {
+      "case": "T08_rehashed_external_verdict_spoof",
+      "rehashed_manifest": true,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    },
+    {
+      "case": "T09_rehashed_prereg_edit_without_lock",
+      "rehashed_manifest": true,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    },
+    {
+      "case": "T10_rehashed_api_budget_overflow",
+      "rehashed_manifest": true,
+      "rejected": true,
+      "verifier_summary": "16/17 checks passed"
+    }
+  ]
+}

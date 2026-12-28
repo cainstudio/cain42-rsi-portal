@@ -1,0 +1,93 @@
+{
+ "repository": "https://github.com/cainstudio/cain42-rsi-portal",
+ "commit": "1d77470ffe331d99545403bbf5a0a00283f9eef0",
+ "branch": "main",
+ "tags": [],
+ "working_tree": "clean export of the commit, made read-only; the verifier ran on a copy",
+ "sha256": {
+  "preregistration": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab",
+  "manifest": "bd8eead24a7a427462a10f0159c7081ee751c83fed0a32877e0f4c2ccf9ee411",
+  "verifier": "a708f6fe1cc62a251b48729b655a53d7f171b213ddfe9fcd82d051fe0dcc6e86",
+  "published_results_file": "e032eb25b30db935ce6ef21d78a313a2d7a5398d776ad5f03ac4a17d97f499f6",
+  "seed_9501": "3a322a43d7f16ffb75e38fdcbb7618c1dd0afc6a92f9d41183a28f176ba6cdd3",
+  "seed_9502": "26361920a1b23a70421c45ac1ccfed1efeff3bf96d1dd25e13d38d92595964df",
+  "seed_9503": "eb613453a3d1a3ed66dd7fe4fb62f153d9c7cb899e37b2d43de4017944ab6bfd",
+  "seed_9504": "750a107c05bb55a152f93f33ecb675561611dc512e4dd1ab4cf20d92c92520e1",
+  "seed_9505": "f868fc4788ea32a649ce275245c13a8fb9e2d411a53894b34adccce4513121f5"
+ },
+ "command": "python3 -I verify_ksr87_offline.py",
+ "executed_at_utc": "2026-12-28T19:25:03Z",
+ "python": "3.14.4",
+ "platform": "Linux x86_64",
+ "exit_code": 1,
+ "stdout": "PASS manifest_hashes [[]]\nFAIL no_unlisted_files [['KSR87_RAW_RESULTS/seed_9502.json']]\nPASS merkle_root\nPASS arity_2_zero [{'n': 31, 'expressible': 0, 'rate': 0.0}]\nPASS arity_3_all [{'n': 31, 'expressible': 31, 'rate': 1.0}]\nPASS binary_synth_zero [{'n': 31, 'repaired': 0, 'rate': 0.0}]\nPASS sweep_monotone [[0.596, 0.719, 0.858, 0.981, 1.0, 1.0]]\nPASS no_admission_at_40 [0]\nPASS admission_needs_full_coverage [(0.976, 1.0)]\nPASS verdicts_follow\nPASS status_line\nPASS mode_is_exploratory\n\n11/12 checks passed\n",
+ "stderr": "",
+ "result": {
+  "ok": false,
+  "n_checks": 12,
+  "n_passed": 11,
+  "checks": [
+   {
+    "check": "manifest_hashes",
+    "ok": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no_unlisted_files",
+    "ok": false,
+    "detail": "['KSR87_RAW_RESULTS/seed_9502.json']"
+   },
+   {
+    "check": "merkle_root",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "arity_2_zero",
+    "ok": true,
+    "detail": "{'n': 31, 'expressible': 0, 'rate': 0.0}"
+   },
+   {
+    "check": "arity_3_all",
+    "ok": true,
+    "detail": "{'n': 31, 'expressible': 31, 'rate': 1.0}"
+   },
+   {
+    "check": "binary_synth_zero",
+    "ok": true,
+    "detail": "{'n': 31, 'repaired': 0, 'rate': 0.0}"
+   },
+   {
+    "check": "sweep_monotone",
+    "ok": true,
+    "detail": "[0.596, 0.719, 0.858, 0.981, 1.0, 1.0]"
+   },
+   {
+    "check": "no_admission_at_40",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "admission_needs_full_coverage",
+    "ok": true,
+    "detail": "(0.976, 1.0)"
+   },
+   {
+    "check": "verdicts_follow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "status_line",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "mode_is_exploratory",
+    "ok": true,
+    "detail": ""
+   }
+  ]
+ },
+ "note": "11 of 12 checks PASS and 1 FAILS. Some texts say that 11 of 12 fail; that is the wrong way round. The results file published in the same folder says 12 of 12: it was written before seed_9502.json was added."
+}
