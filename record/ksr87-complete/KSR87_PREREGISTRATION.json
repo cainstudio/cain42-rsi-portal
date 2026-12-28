@@ -1,0 +1,284 @@
+{
+  "alpha": 0.05,
+  "anthropic_budget_ceiling_usd": 5.0,
+  "arms": [
+    "FULL_LATENT_SYNTH_META",
+    "HUMAN_KSR85_META",
+    "FROZEN_8_ACTIONS",
+    "NO_REPAIR",
+    "RANDOM_ACTION_SYNTH",
+    "RESET_SYNTH_EVERY_GEN",
+    "SHUFFLED_DIAG_SYNTH",
+    "COMPUTE_MATCHED_2X_FROZEN"
+  ],
+  "confirm_salt": "ksr87-confirm-v1",
+  "confirm_seeds": [
+    9500,
+    9501,
+    9502,
+    9503,
+    9504,
+    9505,
+    9506,
+    9507,
+    9508,
+    9509,
+    9510,
+    9511,
+    9512,
+    9513,
+    9514,
+    9515
+  ],
+  "disjoint_seeds_verified": true,
+  "experiment_id": "KSR-87",
+  "external_validation_policy": "Independent novelty validation and independent reproduction remain PENDING until external parties complete them.",
+  "frozen_action_manifest": {
+    "actions_v0": [
+      {
+        "admit_latent": false,
+        "completion": "const",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "const",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "symmetric",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "symmetric",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "poly",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "poly",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      },
+      {
+        "admit_latent": false,
+        "completion": "rowcopy",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "none"
+      },
+      {
+        "admit_latent": false,
+        "completion": "rowcopy",
+        "decomp_stage": "depth1_exact",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage"
+      }
+    ],
+    "actions_v0_sha256": "1af0177be9402dcf97789d98d46e3f796998ac36cfa1dec8dad2554b965fc569",
+    "n_frozen_actions": 8,
+    "total_dsl_space": 240
+  },
+  "frozen_at_utc": "2026-12-06T15:12:39.000619+00:00",
+  "multiple_testing_correction": "Holm-Bonferroni step-down across all 10 primary contrasts",
+  "n_confirm_seeds": 16,
+  "n_total_lineages": 128,
+  "organization": "FIRME AI CORPORATION",
+  "owner_bar": "Beat the hand-written human baseline (HUMAN_KSR85_META) on capability (>= +0.05 held-out lift, Holm-corrected p < 0.05; hard-class repair breakthrough vs 0% KSR-84 / 13.3% KSR-85 / 17.4% KSR-86). Compute reported transparently as secondary.",
+  "pass_rule": "mean_diff >= sesoi AND holm_p < alpha",
+  "pilot_seeds": [
+    9300,
+    9301,
+    9302,
+    9303
+  ],
+  "pilot_summary_sha256": "c7ebbf4df7533571e472bf3c3daadbfad6f60460839a56ca26a043a3d21528e5",
+  "primary_contrasts": [
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "K1_full_vs_human_held_mean",
+      "metric": "held_mean",
+      "question": "Primary head-to-head: does latent-factor action synthesis beat KSR-85 HUMAN on held-out accuracy?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "K2_full_vs_human_held_late",
+      "metric": "held_late",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on late compounding generations (gens 3-4)?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "K3_full_vs_human_ncd_repair",
+      "metric": "ncd_repair_rate",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on exact full-carrier repair of no_consistent_decomposition?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "K4_full_vs_human_ncd_admit",
+      "metric": "ncd_admit_rate",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on certified novel admission (outside Cl_2(B)) on no_consistent_decomposition?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "FROZEN_8_ACTIONS",
+      "id": "K5_full_vs_frozen8_held_mean",
+      "metric": "held_mean",
+      "question": "Does expanding the action vocabulary beat KSR-84 FROZEN_8_ACTIONS on held-out accuracy?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "NO_REPAIR",
+      "id": "K6_full_vs_no_repair_held_mean",
+      "metric": "held_mean",
+      "question": "Does latent-factor synthesis beat NO_REPAIR baseline on held-out accuracy?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "RANDOM_ACTION_SYNTH",
+      "id": "K7_full_vs_random_held_mean",
+      "metric": "held_mean",
+      "question": "Does validated failure-directed synthesis beat random unvalidated operators from the same 240-op DSL?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "SHUFFLED_DIAG_SYNTH",
+      "id": "K8_full_vs_shuffled_ncd_repair",
+      "metric": "ncd_repair_rate",
+      "question": "Once action synthesis is unlocked, is uncorrupted diagnostic observability causally necessary for hard-class repair?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "K9_full_vs_human_transfer_ncd",
+      "metric": "transfer_ncd_repair_rate",
+      "question": "Does the synthesized repair operator transfer frozen (zero retraining) to unseen domains (Z7, LAT7, S3)?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "RESET_SYNTH_EVERY_GEN",
+      "id": "K10_full_vs_reset_transfer_ncd",
+      "metric": "transfer_ncd_repair_rate",
+      "question": "Is cross-generation inheritance of the synthesized operator causally required for unseen-domain hard-class repair?",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    }
+  ],
+  "protocol": {
+    "determinism": "SHA-256 seeded RNG only; zero Python built-in hash()",
+    "gens": 5,
+    "max_synth_admissions": 2,
+    "min_v0_fails_for_synth": 2,
+    "n_held_per_gen": 8,
+    "n_train_per_gen": 4,
+    "obs_test": 0.35,
+    "obs_train": 0.5,
+    "synth_max_probes": 2,
+    "transfer_freeze": true,
+    "transfer_gens": 2
+  },
+  "schema": "cain42.ksr87.preregistration.v1",
+  "secondary_contrasts": [
+    {
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "id": "S1_full_vs_compute2x_held_mean",
+      "metric": "held_mean",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "id": "S2_full_vs_compute2x_held_late",
+      "metric": "held_late",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "id": "S3_full_vs_compute2x_ncd_repair",
+      "metric": "ncd_repair_rate",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "SHUFFLED_DIAG_SYNTH",
+      "id": "S4_full_vs_shuffled_held_mean",
+      "metric": "held_mean",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "RESET_SYNTH_EVERY_GEN",
+      "id": "S5_full_vs_reset_held_late",
+      "metric": "held_late",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "HUMAN_KSR85_META",
+      "id": "S6_full_vs_human_transfer_mean",
+      "metric": "transfer_mean",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    },
+    {
+      "control": "FROZEN_8_ACTIONS",
+      "id": "S7_full_vs_frozen8_transfer_mean",
+      "metric": "transfer_mean",
+      "sesoi": 0.05,
+      "treatment": "FULL_LATENT_SYNTH_META"
+    }
+  ],
+  "sesoi": 0.05,
+  "source_sha256": {
+    "__init__.py": "c50050c3f479f1d20a8eec5f1a50722181dc2c8690640ad6df0b1d5cd6bb567b",
+    "action_synth.py": "63fbc9e8575b373b3d2cc3d960f178185915969185fdf14639f7650285ab920b",
+    "engine.py": "75b9ad2e1e1647d06b35622b96288672e68a12bc8d3414f4065748bf72482718",
+    "stats.py": "65100f3604b9a90ae225ee68f014753f572ca07aeb4db131726ef47570c12375"
+  },
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "substrate": "cain/ksr82 (exact finite-algebra substrate, unmodified)",
+  "title": "Latent-Factor Action Synthesis: Inverting Missing Algebraic Operators to Overcome KSR-84/KSR-85/KSR-86 Repair & Held-Out Ceilings",
+  "train_domains": [
+    "Z5",
+    "LAT5",
+    "GF2"
+  ],
+  "transfer_domains": {
+    "far": [
+      "S3"
+    ],
+    "near": [
+      "Z7",
+      "LAT7"
+    ]
+  }
+}

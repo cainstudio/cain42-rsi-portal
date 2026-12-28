@@ -1,0 +1,302 @@
+{
+ "as_expected": 24,
+ "total": 24,
+ "cases": [
+  {
+   "attack": "untouched record",
+   "expected": "PASS",
+   "strict_verdict": "PASS",
+   "strict_exit": 0,
+   "caught_by": [],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "missing seed",
+   "expected": "REFUSED",
+   "strict_verdict": "INCOMPLETE",
+   "strict_exit": 2,
+   "caught_by": [],
+   "missing_seeds": [
+    9507
+   ],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "missing seed, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one"
+   ],
+   "missing_seeds": [
+    9507
+   ],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "unmanifested seed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "no_unlisted_files",
+    "only_preregistered_seeds"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "extra seed, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "only_preregistered_seeds"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "modified seed file",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "every_listed_file_unaltered",
+    "ten_primary_results_recomputed"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "modified seed file, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "ten_primary_results_recomputed"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "missing result",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "readable"
+   ],
+   "missing_seeds": null,
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "modified result",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "every_listed_file_unaltered",
+    "ten_primary_results_recomputed"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "modified result, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "ten_primary_results_recomputed"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "duplicate seed under another number, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "seed_9501_not_a_copy",
+    "ten_primary_results_recomputed"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "wrong seed number inside the file, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "seed_9503_identity"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "two seed files swapped, Merkle root unchanged",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "seed_9500_identity",
+    "seed_9501_identity"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "manifest cut short",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "no_unlisted_files",
+    "merkle_root"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "Merkle root replaced",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "merkle_root"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "unsealed result file added",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "no_unlisted_files"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "refused"
+  },
+  {
+   "attack": "unsealed file hidden in a folder called src",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "no_unlisted_files"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "wrong preregistration, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one",
+    "preregistration_is_the_pinned_one"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "report replaced by a link, same bytes",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "no_links"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "report substituted, resealed",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "manifest_is_the_pinned_one"
+   ],
+   "missing_seeds": [],
+   "as_expected": true,
+   "original_verifier": "ACCEPTED"
+  },
+  {
+   "attack": "signed copy, throwaway test key",
+   "expected": "PASS",
+   "strict_verdict": "PASS",
+   "strict_exit": 0,
+   "caught_by": [],
+   "missing_seeds": [],
+   "as_expected": true
+  },
+  {
+   "attack": "missing signature",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "signature"
+   ],
+   "missing_seeds": [],
+   "as_expected": true
+  },
+  {
+   "attack": "signature by another key",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "signature"
+   ],
+   "missing_seeds": [],
+   "as_expected": true
+  },
+  {
+   "attack": "damaged signature",
+   "expected": "REFUSED",
+   "strict_verdict": "FAIL",
+   "strict_exit": 1,
+   "caught_by": [
+    "signature"
+   ],
+   "missing_seeds": [],
+   "as_expected": true
+  }
+ ]
+}

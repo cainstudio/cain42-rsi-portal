@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "n_passed": 17,
+  "n_total": 17,
+  "merkle_root": "ec13d1d5565cb97b4b0651911c22d7625bef478e8874f5270642a71759cea599",
+  "checks": [
+    {
+      "check": "manifest_hashes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "no_unlisted_or_missing_files",
+      "passed": true,
+      "detail": {
+        "unlisted": [],
+        "missing": []
+      }
+    },
+    {
+      "check": "merkle_root",
+      "passed": true,
+      "detail": "ec13d1d5565cb97b"
+    },
+    {
+      "check": "prereg_sha256",
+      "passed": true,
+      "detail": "49f51e4733105863"
+    },
+    {
+      "check": "disjoint_pilot_confirm_seeds",
+      "passed": true,
+      "detail": "pilot=4 confirm=16"
+    },
+    {
+      "check": "raw_covers_all_seeds_and_arms",
+      "passed": true,
+      "detail": "16x8=128 lineages"
+    },
+    {
+      "check": "n_seeds_consistent",
+      "passed": true,
+      "detail": 16
+    },
+    {
+      "check": "primary_contrasts_recompute",
+      "passed": true,
+      "detail": "10/10"
+    },
+    {
+      "check": "holm_bonferroni_recomputes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "pass_gates_exact",
+      "passed": true,
+      "detail": "1/10 PASS"
+    },
+    {
+      "check": "secondary_contrasts_recompute",
+      "passed": true,
+      "detail": "7/7"
+    },
+    {
+      "check": "arm_summaries_recompute",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "synthesized_actions_strictly_outside_v0",
+      "passed": true,
+      "detail": "admissions=14"
+    },
+    {
+      "check": "external_validation_strictly_pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "overall_verdict_follows_rule",
+      "passed": true,
+      "detail": "NULL_OR_FAIL == NULL_OR_FAIL"
+    },
+    {
+      "check": "api_budget_and_zero_confirm_api",
+      "passed": true,
+      "detail": "usd=0.001236"
+    },
+    {
+      "check": "mandatory_status_and_entity",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

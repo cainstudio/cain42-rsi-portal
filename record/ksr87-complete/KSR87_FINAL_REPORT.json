@@ -1,0 +1,1237 @@
+{
+  "schema": "cain42.ksr87.final_report.v1",
+  "experiment_id": "KSR-87",
+  "title": "Latent-Factor Action Synthesis: Inverting Missing Algebraic Operators to Overcome KSR-84/KSR-85/KSR-86 Repair & Held-Out Ceilings",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "e155_e356_qualifier": "Superorganism capability not supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error.",
+  "generated_at_utc": "2026-12-06T15:34:37.370237+00:00",
+  "prereg_sha256": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab",
+  "overall": "NULL_OR_FAIL",
+  "external_novelty": "PENDING",
+  "external_reproduction": "PENDING",
+  "n_confirm_seeds": 16,
+  "n_lineages": 128,
+  "n_primary_pass": 1,
+  "n_primary_total": 10,
+  "headline": {
+    "full_held_mean": 0.538021,
+    "human_held_mean": 0.516146,
+    "diff_held_mean_vs_human": 0.021875,
+    "holm_p_held_mean_vs_human": 0.13012406570992716,
+    "full_held_late": 0.46224,
+    "human_held_late": 0.433594,
+    "diff_held_late_vs_human": 0.028646,
+    "full_ncd_admit_rate": 0.239898,
+    "human_ncd_admit_rate": 0.0,
+    "full_ncd_repair_rate": 0.103617,
+    "human_ncd_repair_rate": 0.0,
+    "full_transfer_ncd_repair_rate": 0.285417,
+    "human_transfer_ncd_repair_rate": 0.0
+  },
+  "arm_summary": {
+    "FULL_LATENT_SYNTH_META": {
+      "held_mean": 0.538021,
+      "held_mean_sd": 0.133159,
+      "held_early": 0.654948,
+      "held_late": 0.46224,
+      "held_late_sd": 0.122715,
+      "compounding_retention": -0.192708,
+      "ncd_count_total": 119,
+      "ncd_repaired_total": 12,
+      "ncd_admitted_total": 27,
+      "ncd_repair_rate": 0.103617,
+      "ncd_admit_rate": 0.239898,
+      "overall_repair_rate": 0.201731,
+      "transfer_mean": 0.68099,
+      "transfer_compounding_mean": 0.572917,
+      "transfer_ncd_count_total": 37,
+      "transfer_ncd_repaired_total": 10,
+      "transfer_ncd_repair_rate": 0.285417,
+      "synthesized_ops_mean": 0.875,
+      "latent_ops_admitted_total": 50,
+      "latent_ops_admitted_mean": 3.125,
+      "cost_units_mean": 1883137507.12,
+      "cost_per_solved_mean": 20389771.35,
+      "train_curve_mean": [
+        0.833333,
+        0.476562,
+        0.455729,
+        0.492187,
+        0.432292
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.1875,
+          0.140625,
+          0.109375
+        ],
+        "LAT5": [
+          0.789062,
+          0.5,
+          0.554688,
+          0.609375,
+          0.578125
+        ],
+        "GF2": [
+          0.9375,
+          0.632812,
+          0.625,
+          0.726562,
+          0.609375
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.296875
+        ],
+        "LAT7": [
+          0.84375,
+          0.679688
+        ],
+        "S3": [
+          0.882812,
+          0.742188
+        ]
+      }
+    },
+    "HUMAN_KSR85_META": {
+      "held_mean": 0.516146,
+      "held_mean_sd": 0.151977,
+      "held_early": 0.641927,
+      "held_late": 0.433594,
+      "held_late_sd": 0.157236,
+      "compounding_retention": -0.208333,
+      "ncd_count_total": 134,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_repair_rate": 0.0,
+      "ncd_admit_rate": 0.0,
+      "overall_repair_rate": 0.171872,
+      "transfer_mean": 0.670573,
+      "transfer_compounding_mean": 0.546875,
+      "transfer_ncd_count_total": 41,
+      "transfer_ncd_repaired_total": 0,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_mean": 0.0,
+      "latent_ops_admitted_total": 0,
+      "latent_ops_admitted_mean": 0.0,
+      "cost_units_mean": 1593458625.0,
+      "cost_per_solved_mean": 18295859.08,
+      "train_curve_mean": [
+        0.825521,
+        0.458333,
+        0.429688,
+        0.442708,
+        0.424479
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.1875,
+          0.09375,
+          0.109375
+        ],
+        "LAT5": [
+          0.765625,
+          0.453125,
+          0.476562,
+          0.5,
+          0.5625
+        ],
+        "GF2": [
+          0.9375,
+          0.625,
+          0.625,
+          0.734375,
+          0.601562
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.242188
+        ],
+        "LAT7": [
+          0.867188,
+          0.648438
+        ],
+        "S3": [
+          0.875,
+          0.75
+        ]
+      }
+    },
+    "FROZEN_8_ACTIONS": {
+      "held_mean": 0.499479,
+      "held_mean_sd": 0.131778,
+      "held_early": 0.640625,
+      "held_late": 0.407552,
+      "held_late_sd": 0.131094,
+      "compounding_retention": -0.233073,
+      "ncd_count_total": 147,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_repair_rate": 0.0,
+      "ncd_admit_rate": 0.0,
+      "overall_repair_rate": 0.069686,
+      "transfer_mean": 0.613281,
+      "transfer_compounding_mean": 0.466146,
+      "transfer_ncd_count_total": 47,
+      "transfer_ncd_repaired_total": 0,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_mean": 0.0,
+      "latent_ops_admitted_total": 0,
+      "latent_ops_admitted_mean": 0.0,
+      "cost_units_mean": 1227489683.06,
+      "cost_per_solved_mean": 14719645.26,
+      "train_curve_mean": [
+        0.833333,
+        0.447917,
+        0.401042,
+        0.421875,
+        0.393229
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.1875,
+          0.09375,
+          0.101562
+        ],
+        "LAT5": [
+          0.789062,
+          0.421875,
+          0.390625,
+          0.445312,
+          0.476562
+        ],
+        "GF2": [
+          0.9375,
+          0.625,
+          0.625,
+          0.726562,
+          0.601562
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.203125
+        ],
+        "LAT7": [
+          0.796875,
+          0.484375
+        ],
+        "S3": [
+          0.84375,
+          0.710938
+        ]
+      }
+    },
+    "NO_REPAIR": {
+      "held_mean": 0.49375,
+      "held_mean_sd": 0.129225,
+      "held_early": 0.634115,
+      "held_late": 0.402344,
+      "held_late_sd": 0.134095,
+      "compounding_retention": -0.231771,
+      "ncd_count_total": 149,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_repair_rate": 0.0,
+      "ncd_admit_rate": 0.0,
+      "overall_repair_rate": 0.0,
+      "transfer_mean": 0.58724,
+      "transfer_compounding_mean": 0.427083,
+      "transfer_ncd_count_total": 52,
+      "transfer_ncd_repaired_total": 0,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_mean": 0.0,
+      "latent_ops_admitted_total": 0,
+      "latent_ops_admitted_mean": 0.0,
+      "cost_units_mean": 895877583.81,
+      "cost_per_solved_mean": 10919565.92,
+      "train_curve_mean": [
+        0.830729,
+        0.4375,
+        0.395833,
+        0.416667,
+        0.388021
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.289062,
+          0.195312,
+          0.09375,
+          0.101562
+        ],
+        "LAT5": [
+          0.78125,
+          0.398438,
+          0.367188,
+          0.429688,
+          0.460938
+        ],
+        "GF2": [
+          0.9375,
+          0.625,
+          0.625,
+          0.726562,
+          0.601562
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.242188
+        ],
+        "LAT7": [
+          0.773438,
+          0.398438
+        ],
+        "S3": [
+          0.828125,
+          0.640625
+        ]
+      }
+    },
+    "RANDOM_ACTION_SYNTH": {
+      "held_mean": 0.507812,
+      "held_mean_sd": 0.147399,
+      "held_early": 0.640625,
+      "held_late": 0.417969,
+      "held_late_sd": 0.141394,
+      "compounding_retention": -0.222656,
+      "ncd_count_total": 143,
+      "ncd_repaired_total": 8,
+      "ncd_admitted_total": 20,
+      "ncd_repair_rate": 0.040737,
+      "ncd_admit_rate": 0.111979,
+      "overall_repair_rate": 0.080677,
+      "transfer_mean": 0.610677,
+      "transfer_compounding_mean": 0.463542,
+      "transfer_ncd_count_total": 49,
+      "transfer_ncd_repaired_total": 3,
+      "transfer_ncd_repair_rate": 0.067708,
+      "synthesized_ops_mean": 0.0,
+      "latent_ops_admitted_total": 32,
+      "latent_ops_admitted_mean": 2.0,
+      "cost_units_mean": 1495499084.19,
+      "cost_per_solved_mean": 18306733.27,
+      "train_curve_mean": [
+        0.830729,
+        0.450521,
+        0.421875,
+        0.427083,
+        0.408854
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.265625,
+          0.195312,
+          0.117188,
+          0.101562
+        ],
+        "LAT5": [
+          0.78125,
+          0.46875,
+          0.460938,
+          0.460938,
+          0.523438
+        ],
+        "GF2": [
+          0.9375,
+          0.617188,
+          0.609375,
+          0.703125,
+          0.601562
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.242188
+        ],
+        "LAT7": [
+          0.789062,
+          0.445312
+        ],
+        "S3": [
+          0.84375,
+          0.703125
+        ]
+      }
+    },
+    "RESET_SYNTH_EVERY_GEN": {
+      "held_mean": 0.538021,
+      "held_mean_sd": 0.134817,
+      "held_early": 0.651042,
+      "held_late": 0.467448,
+      "held_late_sd": 0.139021,
+      "compounding_retention": -0.183594,
+      "ncd_count_total": 124,
+      "ncd_repaired_total": 12,
+      "ncd_admitted_total": 24,
+      "ncd_repair_rate": 0.082114,
+      "ncd_admit_rate": 0.168664,
+      "overall_repair_rate": 0.198088,
+      "transfer_mean": 0.670573,
+      "transfer_compounding_mean": 0.546875,
+      "transfer_ncd_count_total": 41,
+      "transfer_ncd_repaired_total": 0,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_mean": 1.1875,
+      "latent_ops_admitted_total": 24,
+      "latent_ops_admitted_mean": 1.5,
+      "cost_units_mean": 1732966462.25,
+      "cost_per_solved_mean": 19028643.38,
+      "train_curve_mean": [
+        0.830729,
+        0.471354,
+        0.453125,
+        0.492188,
+        0.442708
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.1875,
+          0.125,
+          0.101562
+        ],
+        "LAT5": [
+          0.78125,
+          0.492188,
+          0.546875,
+          0.617188,
+          0.609375
+        ],
+        "GF2": [
+          0.9375,
+          0.625,
+          0.625,
+          0.734375,
+          0.617188
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.242188
+        ],
+        "LAT7": [
+          0.867188,
+          0.648438
+        ],
+        "S3": [
+          0.875,
+          0.75
+        ]
+      }
+    },
+    "SHUFFLED_DIAG_SYNTH": {
+      "held_mean": 0.516146,
+      "held_mean_sd": 0.126435,
+      "held_early": 0.640625,
+      "held_late": 0.442708,
+      "held_late_sd": 0.118463,
+      "compounding_retention": -0.197917,
+      "ncd_count_total": 139,
+      "ncd_repaired_total": 12,
+      "ncd_admitted_total": 22,
+      "ncd_repair_rate": 0.088587,
+      "ncd_admit_rate": 0.166836,
+      "overall_repair_rate": 0.193192,
+      "transfer_mean": 0.643229,
+      "transfer_compounding_mean": 0.510417,
+      "transfer_ncd_count_total": 38,
+      "transfer_ncd_repaired_total": 6,
+      "transfer_ncd_repair_rate": 0.208333,
+      "synthesized_ops_mean": 1.5,
+      "latent_ops_admitted_total": 65,
+      "latent_ops_admitted_mean": 4.0625,
+      "cost_units_mean": 1759173267.38,
+      "cost_per_solved_mean": 20188398.34,
+      "train_curve_mean": [
+        0.828125,
+        0.453125,
+        0.414062,
+        0.447917,
+        0.4375
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.179688,
+          0.101562,
+          0.109375
+        ],
+        "LAT5": [
+          0.773438,
+          0.429688,
+          0.429688,
+          0.523438,
+          0.585938
+        ],
+        "GF2": [
+          0.9375,
+          0.632812,
+          0.632812,
+          0.71875,
+          0.617188
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.257812
+        ],
+        "LAT7": [
+          0.84375,
+          0.609375
+        ],
+        "S3": [
+          0.84375,
+          0.664062
+        ]
+      }
+    },
+    "COMPUTE_MATCHED_2X_FROZEN": {
+      "held_mean": 0.511979,
+      "held_mean_sd": 0.134645,
+      "held_early": 0.651042,
+      "held_late": 0.417969,
+      "held_late_sd": 0.129428,
+      "compounding_retention": -0.233073,
+      "ncd_count_total": 137,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_repair_rate": 0.0,
+      "ncd_admit_rate": 0.0,
+      "overall_repair_rate": 0.152634,
+      "transfer_mean": 0.630208,
+      "transfer_compounding_mean": 0.484375,
+      "transfer_ncd_count_total": 46,
+      "transfer_ncd_repaired_total": 0,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_mean": 0.0,
+      "latent_ops_admitted_total": 0,
+      "latent_ops_admitted_mean": 0.0,
+      "cost_units_mean": 1493537120.69,
+      "cost_per_solved_mean": 17407626.28,
+      "train_curve_mean": [
+        0.835938,
+        0.466146,
+        0.421875,
+        0.432292,
+        0.403646
+      ],
+      "train_by_domain_mean": {
+        "Z5": [
+          0.773438,
+          0.296875,
+          0.1875,
+          0.085938,
+          0.109375
+        ],
+        "LAT5": [
+          0.796875,
+          0.484375,
+          0.453125,
+          0.484375,
+          0.492188
+        ],
+        "GF2": [
+          0.9375,
+          0.617188,
+          0.625,
+          0.726562,
+          0.609375
+        ]
+      },
+      "transfer_curves_mean": {
+        "Z7": [
+          0.640625,
+          0.203125
+        ],
+        "LAT7": [
+          0.8125,
+          0.53125
+        ],
+        "S3": [
+          0.875,
+          0.71875
+        ]
+      }
+    }
+  },
+  "primary_contrasts": [
+    {
+      "id": "K1_full_vs_human_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "held_mean",
+      "question": "Primary head-to-head: does latent-factor action synthesis beat KSR-85 HUMAN on held-out accuracy?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.516146,
+      "mean_diff": 0.021875,
+      "sd_diff": 0.03966,
+      "se_diff": 0.009915,
+      "t_stat": 2.206252,
+      "p_value": 0.04337468856997572,
+      "ci95": [
+        0.000742,
+        0.043008
+      ],
+      "cohens_dz": 0.551563,
+      "mde80": 0.029478,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        8,
+        4,
+        4
+      ],
+      "holm_p": 0.13012406570992716,
+      "passes_sesoi": false,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K2_full_vs_human_held_late",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "held_late",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on late compounding generations (gens 3-4)?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.46224,
+      "mean_control": 0.433594,
+      "mean_diff": 0.028646,
+      "sd_diff": 0.058864,
+      "se_diff": 0.014716,
+      "t_stat": 1.946572,
+      "p_value": 0.07056345695040384,
+      "ci95": [
+        -0.002721,
+        0.060012
+      ],
+      "cohens_dz": 0.486643,
+      "mde80": 0.043752,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        8,
+        3,
+        5
+      ],
+      "holm_p": 0.14112691390080767,
+      "passes_sesoi": false,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K3_full_vs_human_ncd_repair",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "ncd_repair_rate",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on exact full-carrier repair of no_consistent_decomposition?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.103617,
+      "mean_control": 0.0,
+      "mean_diff": 0.103617,
+      "sd_diff": 0.1749,
+      "se_diff": 0.043725,
+      "t_stat": 2.36975,
+      "p_value": 0.03163847595552578,
+      "ci95": [
+        0.01042,
+        0.196815
+      ],
+      "cohens_dz": 0.592437,
+      "mde80": 0.129997,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        6,
+        10,
+        0
+      ],
+      "holm_p": 0.12655390382210313,
+      "passes_sesoi": true,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K4_full_vs_human_ncd_admit",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "ncd_admit_rate",
+      "question": "Does latent-factor synthesis beat KSR-85 HUMAN on certified novel admission (outside Cl_2(B)) on no_consistent_decomposition?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.239898,
+      "mean_control": 0.0,
+      "mean_diff": 0.239898,
+      "sd_diff": 0.226672,
+      "se_diff": 0.056668,
+      "t_stat": 4.233394,
+      "p_value": 0.0007225221896822176,
+      "ci95": [
+        0.119113,
+        0.360683
+      ],
+      "cohens_dz": 1.058349,
+      "mde80": 0.168478,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        11,
+        5,
+        0
+      ],
+      "holm_p": 0.007225221896822176,
+      "passes_sesoi": true,
+      "passes_holm": true,
+      "gate": "PASS"
+    },
+    {
+      "id": "K5_full_vs_frozen8_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "FROZEN_8_ACTIONS",
+      "metric": "held_mean",
+      "question": "Does expanding the action vocabulary beat KSR-84 FROZEN_8_ACTIONS on held-out accuracy?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.499479,
+      "mean_diff": 0.038542,
+      "sd_diff": 0.04971,
+      "se_diff": 0.012427,
+      "t_stat": 3.101333,
+      "p_value": 0.007297331963407761,
+      "ci95": [
+        0.012053,
+        0.06503
+      ],
+      "cohens_dz": 0.775333,
+      "mde80": 0.036948,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        14,
+        1,
+        1
+      ],
+      "holm_p": 0.05108132374385433,
+      "passes_sesoi": false,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K6_full_vs_no_repair_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "NO_REPAIR",
+      "metric": "held_mean",
+      "question": "Does latent-factor synthesis beat NO_REPAIR baseline on held-out accuracy?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.49375,
+      "mean_diff": 0.044271,
+      "sd_diff": 0.050159,
+      "se_diff": 0.01254,
+      "t_stat": 3.530448,
+      "p_value": 0.003028305144896453,
+      "ci95": [
+        0.017543,
+        0.070999
+      ],
+      "cohens_dz": 0.882612,
+      "mde80": 0.037281,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        13,
+        2,
+        1
+      ],
+      "holm_p": 0.02725474630406808,
+      "passes_sesoi": false,
+      "passes_holm": true,
+      "gate": "DIRECTIONAL_BELOW_SESOI"
+    },
+    {
+      "id": "K7_full_vs_random_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "RANDOM_ACTION_SYNTH",
+      "metric": "held_mean",
+      "question": "Does validated failure-directed synthesis beat random unvalidated operators from the same 240-op DSL?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.507812,
+      "mean_diff": 0.030208,
+      "sd_diff": 0.034275,
+      "se_diff": 0.008569,
+      "t_stat": 3.525418,
+      "p_value": 0.0030597177060638667,
+      "ci95": [
+        0.011945,
+        0.048472
+      ],
+      "cohens_dz": 0.881354,
+      "mde80": 0.025475,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        12,
+        3,
+        1
+      ],
+      "holm_p": 0.02725474630406808,
+      "passes_sesoi": false,
+      "passes_holm": true,
+      "gate": "DIRECTIONAL_BELOW_SESOI"
+    },
+    {
+      "id": "K8_full_vs_shuffled_ncd_repair",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "SHUFFLED_DIAG_SYNTH",
+      "metric": "ncd_repair_rate",
+      "question": "Once action synthesis is unlocked, is uncorrupted diagnostic observability causally necessary for hard-class repair?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.103617,
+      "mean_control": 0.088587,
+      "mean_diff": 0.01503,
+      "sd_diff": 0.190634,
+      "se_diff": 0.047658,
+      "t_stat": 0.315364,
+      "p_value": 0.7568301607034076,
+      "ci95": [
+        -0.086552,
+        0.116611
+      ],
+      "cohens_dz": 0.078841,
+      "mde80": 0.141692,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        4,
+        7,
+        5
+      ],
+      "holm_p": 0.7568301607034076,
+      "passes_sesoi": false,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K9_full_vs_human_transfer_ncd",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "transfer_ncd_repair_rate",
+      "question": "Does the synthesized repair operator transfer frozen (zero retraining) to unseen domains (Z7, LAT7, S3)?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.285417,
+      "mean_control": 0.0,
+      "mean_diff": 0.285417,
+      "sd_diff": 0.394024,
+      "se_diff": 0.098506,
+      "t_stat": 2.897457,
+      "p_value": 0.011051515327737607,
+      "ci95": [
+        0.075456,
+        0.495377
+      ],
+      "cohens_dz": 0.724364,
+      "mde80": 0.292865,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        7,
+        9,
+        0
+      ],
+      "holm_p": 0.06630909196642565,
+      "passes_sesoi": true,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    },
+    {
+      "id": "K10_full_vs_reset_transfer_ncd",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "RESET_SYNTH_EVERY_GEN",
+      "metric": "transfer_ncd_repair_rate",
+      "question": "Is cross-generation inheritance of the synthesized operator causally required for unseen-domain hard-class repair?",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.285417,
+      "mean_control": 0.0,
+      "mean_diff": 0.285417,
+      "sd_diff": 0.394024,
+      "se_diff": 0.098506,
+      "t_stat": 2.897457,
+      "p_value": 0.011051515327737607,
+      "ci95": [
+        0.075456,
+        0.495377
+      ],
+      "cohens_dz": 0.724364,
+      "mde80": 0.292865,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        7,
+        9,
+        0
+      ],
+      "holm_p": 0.06630909196642565,
+      "passes_sesoi": true,
+      "passes_holm": false,
+      "gate": "NULL_OR_FAIL"
+    }
+  ],
+  "secondary_contrasts": [
+    {
+      "id": "S1_full_vs_compute2x_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "metric": "held_mean",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.511979,
+      "mean_diff": 0.026042,
+      "sd_diff": 0.051449,
+      "se_diff": 0.012862,
+      "t_stat": 2.024662,
+      "p_value": 0.06108459063081276,
+      "ci95": [
+        -0.001374,
+        0.053457
+      ],
+      "cohens_dz": 0.506166,
+      "mde80": 0.03824,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        11,
+        2,
+        3
+      ],
+      "holm_p": null,
+      "passes_sesoi": false,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_NULL"
+    },
+    {
+      "id": "S2_full_vs_compute2x_held_late",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "metric": "held_late",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.46224,
+      "mean_control": 0.417969,
+      "mean_diff": 0.044271,
+      "sd_diff": 0.070496,
+      "se_diff": 0.017624,
+      "t_stat": 2.51198,
+      "p_value": 0.02393283199193117,
+      "ci95": [
+        0.006706,
+        0.081835
+      ],
+      "cohens_dz": 0.627995,
+      "mde80": 0.052397,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        10,
+        5,
+        1
+      ],
+      "holm_p": null,
+      "passes_sesoi": false,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_NULL"
+    },
+    {
+      "id": "S3_full_vs_compute2x_ncd_repair",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "COMPUTE_MATCHED_2X_FROZEN",
+      "metric": "ncd_repair_rate",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.103617,
+      "mean_control": 0.0,
+      "mean_diff": 0.103617,
+      "sd_diff": 0.1749,
+      "se_diff": 0.043725,
+      "t_stat": 2.36975,
+      "p_value": 0.03163847595552578,
+      "ci95": [
+        0.01042,
+        0.196815
+      ],
+      "cohens_dz": 0.592437,
+      "mde80": 0.129997,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        6,
+        10,
+        0
+      ],
+      "holm_p": null,
+      "passes_sesoi": true,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_POS"
+    },
+    {
+      "id": "S4_full_vs_shuffled_held_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "SHUFFLED_DIAG_SYNTH",
+      "metric": "held_mean",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.538021,
+      "mean_control": 0.516146,
+      "mean_diff": 0.021875,
+      "sd_diff": 0.039777,
+      "se_diff": 0.009944,
+      "t_stat": 2.199787,
+      "p_value": 0.043913406947033926,
+      "ci95": [
+        0.00068,
+        0.04307
+      ],
+      "cohens_dz": 0.549947,
+      "mde80": 0.029565,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        8,
+        6,
+        2
+      ],
+      "holm_p": null,
+      "passes_sesoi": false,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_NULL"
+    },
+    {
+      "id": "S5_full_vs_reset_held_late",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "RESET_SYNTH_EVERY_GEN",
+      "metric": "held_late",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.46224,
+      "mean_control": 0.467448,
+      "mean_diff": -0.005208,
+      "sd_diff": 0.04403,
+      "se_diff": 0.011008,
+      "t_stat": -0.47316,
+      "p_value": 0.6429109474193592,
+      "ci95": [
+        -0.02867,
+        0.018254
+      ],
+      "cohens_dz": -0.11829,
+      "mde80": 0.032726,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        4,
+        4,
+        8
+      ],
+      "holm_p": null,
+      "passes_sesoi": false,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_NULL"
+    },
+    {
+      "id": "S6_full_vs_human_transfer_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "HUMAN_KSR85_META",
+      "metric": "transfer_mean",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.68099,
+      "mean_control": 0.670573,
+      "mean_diff": 0.010417,
+      "sd_diff": 0.0599,
+      "se_diff": 0.014975,
+      "t_stat": 0.695608,
+      "p_value": 0.4973105457633875,
+      "ci95": [
+        -0.021502,
+        0.042335
+      ],
+      "cohens_dz": 0.173902,
+      "mde80": 0.044521,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        5,
+        8,
+        3
+      ],
+      "holm_p": null,
+      "passes_sesoi": false,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_NULL"
+    },
+    {
+      "id": "S7_full_vs_frozen8_transfer_mean",
+      "treatment": "FULL_LATENT_SYNTH_META",
+      "control": "FROZEN_8_ACTIONS",
+      "metric": "transfer_mean",
+      "question": "",
+      "n": 16,
+      "df": 15,
+      "mean_treatment": 0.68099,
+      "mean_control": 0.613281,
+      "mean_diff": 0.067708,
+      "sd_diff": 0.118219,
+      "se_diff": 0.029555,
+      "t_stat": 2.290949,
+      "p_value": 0.03686321653717215,
+      "ci95": [
+        0.004714,
+        0.130703
+      ],
+      "cohens_dz": 0.572737,
+      "mde80": 0.087868,
+      "sesoi": 0.05,
+      "wins_ties_losses": [
+        8,
+        5,
+        3
+      ],
+      "holm_p": null,
+      "passes_sesoi": true,
+      "passes_holm": null,
+      "gate": "EXPLORATORY_POS"
+    }
+  ],
+  "verdicts": [
+    {
+      "id": 1,
+      "objective": "Autonomous primitive invention",
+      "verdict": "PASS"
+    },
+    {
+      "id": 2,
+      "objective": "Genuine new capability",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 3,
+      "objective": "Failure-directed discovery",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 4,
+      "objective": "Diagnostic observability",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 5,
+      "objective": "Research efficiency",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 6,
+      "objective": "Second-order meta-improvement (vs HUMAN)",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 7,
+      "objective": "Knowledge & operator inheritance",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 8,
+      "objective": "Cross-domain transfer (Z7, LAT7, S3)",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 9,
+      "objective": "Generational improvement",
+      "verdict": "NULL"
+    },
+    {
+      "id": 10,
+      "objective": "Generational compounding survival",
+      "verdict": "FAIL"
+    },
+    {
+      "id": 11,
+      "objective": "Reliability & determinism",
+      "verdict": "PASS"
+    },
+    {
+      "id": 12,
+      "objective": "Independent novelty validation",
+      "verdict": "PENDING"
+    },
+    {
+      "id": 13,
+      "objective": "Independent reproduction",
+      "verdict": "PENDING"
+    }
+  ],
+  "cost_ledger": {
+    "schema": "cain42.ksr87.cost_ledger.v1",
+    "api_budget_ceiling_usd": 5.0,
+    "api_total_usd": 0.001236,
+    "api_calls_total": 1,
+    "api_within_budget": true,
+    "confirmatory_api_usd": 0.0,
+    "anthropic_pilot_hypothesis_check": {
+      "status": "COMPLETED",
+      "model": "claude-haiku-4-5",
+      "api_calls": 1,
+      "input_tokens": 266,
+      "output_tokens": 194,
+      "usd_cost": 0.001236,
+      "budget_ceiling_usd": 5.0,
+      "within_budget": true,
+      "validation_on_disjoint_pilot_ncd": {
+        "executable_valid": true,
+        "proposed_action": {
+          "decomp_stage": "depth2_expand",
+          "completion": "poly",
+          "pool_mode": "pooled",
+          "probe_policy": "coverage",
+          "admit_latent": true
+        },
+        "outside_v0": true,
+        "n_pilot_ncd_tasks": 20,
+        "v0_baseline_solved": 0,
+        "proposal_admitted": 0,
+        "proposal_admit_rate": 0.0,
+        "proposal_exact_solved": 0,
+        "proposal_exact_solve_rate": 0.0,
+        "rationale": "The depth-1 decomposition failed because the inner binary operator psi(x_i, x_j) is missing from the term library. depth2_expand allows recursive decomposition to synthesize the missing inner operator by expanding to a second level. poly completion enables flexible polynomial-like combinations to capture the missing binary structure. pooled mode leverages multiple candidate operators simultaneousl"
+      },
+      "note": "Model-assisted hypothesis check on disjoint pilot tasks only; confirmatory lineages use 100% deterministic zero-API execution."
+    },
+    "compute": {
+      "wall_seconds_total": 840.9,
+      "cpu_hours_lineages": 1.2537,
+      "n_lineages": 128,
+      "full_vs_human_cost_units_ratio": 1.1818,
+      "full_vs_human_cost_per_solved_ratio": 1.1144
+    }
+  }
+}

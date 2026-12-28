@@ -1,0 +1,44 @@
+{
+  "schema": "cain42.ksr87.cost_ledger.v1",
+  "api_budget_ceiling_usd": 5.0,
+  "api_total_usd": 0.001236,
+  "api_calls_total": 1,
+  "api_within_budget": true,
+  "confirmatory_api_usd": 0.0,
+  "anthropic_pilot_hypothesis_check": {
+    "status": "COMPLETED",
+    "model": "claude-haiku-4-5",
+    "api_calls": 1,
+    "input_tokens": 266,
+    "output_tokens": 194,
+    "usd_cost": 0.001236,
+    "budget_ceiling_usd": 5.0,
+    "within_budget": true,
+    "validation_on_disjoint_pilot_ncd": {
+      "executable_valid": true,
+      "proposed_action": {
+        "decomp_stage": "depth2_expand",
+        "completion": "poly",
+        "pool_mode": "pooled",
+        "probe_policy": "coverage",
+        "admit_latent": true
+      },
+      "outside_v0": true,
+      "n_pilot_ncd_tasks": 20,
+      "v0_baseline_solved": 0,
+      "proposal_admitted": 0,
+      "proposal_admit_rate": 0.0,
+      "proposal_exact_solved": 0,
+      "proposal_exact_solve_rate": 0.0,
+      "rationale": "The depth-1 decomposition failed because the inner binary operator psi(x_i, x_j) is missing from the term library. depth2_expand allows recursive decomposition to synthesize the missing inner operator by expanding to a second level. poly completion enables flexible polynomial-like combinations to capture the missing binary structure. pooled mode leverages multiple candidate operators simultaneousl"
+    },
+    "note": "Model-assisted hypothesis check on disjoint pilot tasks only; confirmatory lineages use 100% deterministic zero-API execution."
+  },
+  "compute": {
+    "wall_seconds_total": 840.9,
+    "cpu_hours_lineages": 1.2537,
+    "n_lineages": 128,
+    "full_vs_human_cost_units_ratio": 1.1818,
+    "full_vs_human_cost_per_solved_ratio": 1.1144
+  }
+}

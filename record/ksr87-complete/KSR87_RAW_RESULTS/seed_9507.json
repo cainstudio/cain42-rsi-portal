@@ -1,0 +1,737 @@
+{
+  "seed": 9507,
+  "salt": "ksr87-confirm-v1",
+  "gens": 5,
+  "transfer_gens": 2,
+  "arms": {
+    "FULL_LATENT_SYNTH_META": {
+      "arm": "FULL_LATENT_SYNTH_META",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          1.0,
+          1.0
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.6333333333333333,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.625,
+        "compounding_retention": -0.08333333333333326,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 1,
+        "overall_repair_rate": 0.14285714285714285,
+        "transfer_mean": 0.5833333333333334,
+        "transfer_compounding_mean": 0.5416666666666666,
+        "transfer_ncd_count": 3,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 11,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1065572415,
+        "cost_per_solved": 10245888.60576923
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1065572415,
+        "solver_calls": 317,
+        "diagnoses": 65,
+        "fits": 147,
+        "probe_tasks": 0,
+        "probe_points": 336
+      },
+      "wall_seconds": 24.721,
+      "n_train_events": 24,
+      "n_transfer_events": 17
+    },
+    "HUMAN_KSR85_META": {
+      "arm": "HUMAN_KSR85_META",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          1.0,
+          1.0
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.6333333333333333,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.625,
+        "compounding_retention": -0.08333333333333326,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 1,
+        "overall_repair_rate": 0.14285714285714285,
+        "transfer_mean": 0.5833333333333334,
+        "transfer_compounding_mean": 0.5416666666666666,
+        "transfer_ncd_count": 3,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 12,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1159405194,
+        "cost_per_solved": 11148126.865384616
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1159405194,
+        "solver_calls": 317,
+        "diagnoses": 65,
+        "fits": 118,
+        "probe_tasks": 0,
+        "probe_points": 328
+      },
+      "wall_seconds": 22.265,
+      "n_train_events": 24,
+      "n_transfer_events": 17
+    },
+    "FROZEN_8_ACTIONS": {
+      "arm": "FROZEN_8_ACTIONS",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.5833333333333334
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.125
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.0
+        ],
+        "LAT7": [
+          0.5,
+          0.25
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.625,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.6041666666666667,
+        "compounding_retention": -0.10416666666666652,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 1,
+        "overall_repair_rate": 0.14285714285714285,
+        "transfer_mean": 0.2708333333333333,
+        "transfer_compounding_mean": 0.08333333333333333,
+        "transfer_ncd_count": 4,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 11,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1159460556,
+        "cost_per_solved": 13175688.136363637
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1159460556,
+        "solver_calls": 311,
+        "diagnoses": 59,
+        "fits": 116,
+        "probe_tasks": 0,
+        "probe_points": 296
+      },
+      "wall_seconds": 22.352,
+      "n_train_events": 24,
+      "n_transfer_events": 19
+    },
+    "NO_REPAIR": {
+      "arm": "NO_REPAIR",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.0,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          0.5,
+          0.25
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.625,
+        "held_early": 0.6875,
+        "held_late": 0.625,
+        "compounding_retention": -0.0625,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 0,
+        "overall_repair_rate": 0.0,
+        "transfer_mean": 0.375,
+        "transfer_compounding_mean": 0.2916666666666667,
+        "transfer_ncd_count": 4,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 10,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 693528912,
+        "cost_per_solved": 7457300.129032258
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 693528912,
+        "solver_calls": 294,
+        "diagnoses": 42,
+        "fits": 94,
+        "probe_tasks": 0,
+        "probe_points": 264
+      },
+      "wall_seconds": 12.369,
+      "n_train_events": 24,
+      "n_transfer_events": 18
+    },
+    "RANDOM_ACTION_SYNTH": {
+      "arm": "RANDOM_ACTION_SYNTH",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.0,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          0.5,
+          0.25
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.625,
+        "held_early": 0.6875,
+        "held_late": 0.625,
+        "compounding_retention": -0.0625,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 6,
+        "overall_repaired": 0,
+        "overall_repair_rate": 0.0,
+        "transfer_mean": 0.375,
+        "transfer_compounding_mean": 0.2916666666666667,
+        "transfer_ncd_count": 4,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 12,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1190111254,
+        "cost_per_solved": 12796895.204301076
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1190111254,
+        "solver_calls": 310,
+        "diagnoses": 58,
+        "fits": 186,
+        "probe_tasks": 0,
+        "probe_points": 304
+      },
+      "wall_seconds": 25.46,
+      "n_train_events": 24,
+      "n_transfer_events": 19
+    },
+    "RESET_SYNTH_EVERY_GEN": {
+      "arm": "RESET_SYNTH_EVERY_GEN",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          1.0,
+          1.0
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.6333333333333333,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.625,
+        "compounding_retention": -0.08333333333333326,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 1,
+        "overall_repair_rate": 0.14285714285714285,
+        "transfer_mean": 0.5833333333333334,
+        "transfer_compounding_mean": 0.5416666666666666,
+        "transfer_ncd_count": 3,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 11,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1077440099,
+        "cost_per_solved": 10360000.951923076
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1077440099,
+        "solver_calls": 317,
+        "diagnoses": 65,
+        "fits": 123,
+        "probe_tasks": 0,
+        "probe_points": 320
+      },
+      "wall_seconds": 33.421,
+      "n_train_events": 24,
+      "n_transfer_events": 17
+    },
+    "SHUFFLED_DIAG_SYNTH": {
+      "arm": "SHUFFLED_DIAG_SYNTH",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.625
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.25
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.625
+        ],
+        "LAT7": [
+          1.0,
+          0.5
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.6333333333333333,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.625,
+        "compounding_retention": -0.08333333333333326,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 1,
+        "overall_repair_rate": 0.14285714285714285,
+        "transfer_mean": 0.5,
+        "transfer_compounding_mean": 0.375,
+        "transfer_ncd_count": 3,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 12,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1643803336,
+        "cost_per_solved": 16438033.36
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1643803336,
+        "solver_calls": 323,
+        "diagnoses": 71,
+        "fits": 145,
+        "probe_tasks": 0,
+        "probe_points": 360
+      },
+      "wall_seconds": 43.089,
+      "n_train_events": 24,
+      "n_transfer_events": 19
+    },
+    "COMPUTE_MATCHED_2X_FROZEN": {
+      "arm": "COMPUTE_MATCHED_2X_FROZEN",
+      "seed": 9507,
+      "salt": "ksr87-confirm-v1",
+      "gens": 5,
+      "transfer_gens": 2,
+      "train_curve": [
+        0.875,
+        0.5416666666666666,
+        0.5,
+        0.625,
+        0.5833333333333334
+      ],
+      "train_by_domain": {
+        "Z5": [
+          0.75,
+          0.125,
+          0.0,
+          0.0,
+          0.125
+        ],
+        "LAT5": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "GF2": [
+          0.875,
+          0.5,
+          0.5,
+          0.875,
+          0.75
+        ]
+      },
+      "transfer_curves": {
+        "Z7": [
+          0.5,
+          0.0
+        ],
+        "LAT7": [
+          0.5,
+          0.5
+        ],
+        "S3": [
+          0.375,
+          0.0
+        ]
+      },
+      "metrics": {
+        "held_mean": 0.625,
+        "held_early": 0.7083333333333333,
+        "held_late": 0.6041666666666667,
+        "compounding_retention": -0.10416666666666652,
+        "ncd_count": 5,
+        "ncd_repaired": 0,
+        "ncd_admitted": 0,
+        "ncd_repair_rate": 0.0,
+        "ncd_admit_rate": 0.0,
+        "overall_failed_count": 7,
+        "overall_repaired": 2,
+        "overall_repair_rate": 0.2857142857142857,
+        "transfer_mean": 0.3125,
+        "transfer_compounding_mean": 0.16666666666666666,
+        "transfer_ncd_count": 4,
+        "transfer_ncd_repaired": 0,
+        "transfer_ncd_repair_rate": 0.0,
+        "synthesized_ops_admitted": 0,
+        "latent_ops_admitted": 0,
+        "train_library_sizes": {
+          "Z5": 12,
+          "LAT5": 3,
+          "GF2": 4
+        },
+        "cost_units": 1522902830,
+        "cost_per_solved": 16921142.555555556
+      },
+      "admitted_operators": [],
+      "cost": {
+        "units": 1522902830,
+        "solver_calls": 323,
+        "diagnoses": 71,
+        "fits": 126,
+        "probe_tasks": 0,
+        "probe_points": 368
+      },
+      "wall_seconds": 36.141,
+      "n_train_events": 24,
+      "n_transfer_events": 19
+    }
+  },
+  "seed_wall_seconds": 219.819
+}
