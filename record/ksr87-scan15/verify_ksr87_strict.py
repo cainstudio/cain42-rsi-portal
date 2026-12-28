@@ -14,6 +14,13 @@ from pathlib import Path
 # The original Merkle root covers the file hashes but not the file names, so the manifest itself is pinned here.
 PREREG = "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab"
 MANIFESTS = {"81e6c49ffc568de4d376eae87f8613c61f935250ade25426a6ab1e8c0d6b5a2a": "complete campaign", "bd8eead24a7a427462a10f0159c7081ee751c83fed0a32877e0f4c2ccf9ee411": "exploratory record sealed during the run"}
+# Written after the hash list, so it cannot name them; pinned here. None: not part of that record.
+SIDE = {'complete campaign': {'KSR87_OMEGA_SEAL.json': '6c1b882bce128c8da0c5c80dcc674d861667e7f809913844b713371968ee0d75',
+                       'KSR87_TAMPER.json': '4a597c14d34b381f44115fff47534dbede84bae4046ed3d89cb5bbedd6decb64',
+                       'VERIFICATION_RESULTS.json': '3b260ef7f99c629bd894a501c73cebf716e33cede386bf60528ec36e68d99bdd'},
+ 'exploratory record sealed during the run': {'KSR87_OMEGA_SEAL.json': '5545b27d1c5929c4118abafae9847937582cab509dc31fea30034ba597ff9195',
+                                              'KSR87_TAMPER.json': None,
+                                              'VERIFICATION_RESULTS.json': 'e032eb25b30db935ce6ef21d78a313a2d7a5398d776ad5f03ac4a17d97f499f6'}}
 UNSEALED = {"MANIFEST.sha256", "MANIFEST.sha256.sig", "MERKLE_ROOT.txt", "KSR87_OMEGA_SEAL.json", "KSR87_TAMPER.json", "VERIFICATION_RESULTS.json"}
 sha = lambda b: hashlib.sha256(b).hexdigest()
 
@@ -41,10 +48,12 @@ def verify(base, key=None):
         m = re.fullmatch(r"([0-9a-f]{64})  (\S.*)", line)
         if not m or m[2] in listed or m[2].startswith("/") or ".." in Path(m[2]).parts: check("manifest_line_valid", False, line); continue
         listed[m[2]] = m[1]
-    names = {p.relative_to(base).as_posix() for p in base.rglob("*") if p.is_file() or p.is_symlink()}
+    names = {p.relative_to(base).as_posix() for p in base.rglob("*") if p.is_symlink() or not p.is_dir()}
+    if not check("only_ordinary_files", not (x := sorted(n for n in names if not (base / n).is_symlink() and not (base / n).is_file())), x): return finish(checks, missing, kind, "NOT CHECKED")
     check("no_links", not [n for n in names if (base / n).is_symlink()])
     check("no_unlisted_files", not (x := sorted(names - UNSEALED - set(listed))), x)
     check("every_listed_file_unaltered", not (x := sorted(n for n in listed if n in names and sha((base / n).read_bytes()) != listed[n])), x)
+    check("seal_tamper_and_results_files_unaltered", not (x := [n for n, h in SIDE.get(kind, {}).items() if (sha((base / n).read_bytes()) if n in names else None) != h]), x)
     seed_name = lambda s: f"KSR87_RAW_RESULTS/seed_{s}.json"
     check("no_listed_file_missing_except_seeds", not (x := sorted(n for n in set(listed) - names if not n.startswith("KSR87_RAW_RESULTS/"))), x)
     check("merkle_root", merkle(list(listed.values())) == (base / "MERKLE_ROOT.txt").read_text().strip())
