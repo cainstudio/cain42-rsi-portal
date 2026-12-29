@@ -80,4 +80,4 @@ python3 -m http.server 8080
 # open http://localhost:8080
 ```
 
-MIT-licensed code, CC-BY-4.0 evidence.
+Licence: [Apache License 2.0](LICENSE).
