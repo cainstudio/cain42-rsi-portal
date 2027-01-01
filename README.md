@@ -1,5 +1,18 @@
 # CAIN-42 · RSI Live Evidence Portal
 
+## Current technical status — January 1, 2027
+
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · Sustained second-order RSI: NOT ESTABLISHED.**
+
+The portal visualizes pinned evidence; generated charts are not fresh experiments or external replication.
+
+Grokbot's owner-commissioned Scan 23 passed 7/7 on December 30, 2026, on the public-evidence scope only. It is not a security or release certification or scientific replication. Private engines were not tested. Class E independent scientific replication remains open; the signed external KSR-81R frozen-engine rerun is Class D.
+
+Directive 004 reached **Level 3 witness-observed completion** for one harmless MCPGate operation using scoped permits, authenticated witness communication, signed receipts and offline verification. The witness and evaluator shared one administrator. Directive 005 added local checkpoint, trust revision, revocation and replay checks. Neither established independent administration, cross-host trust, Level 4, or a customer production deployment. Compromised-executor and out-of-band execution risks remain unresolved.
+
+[Dated evidence, benchmark conditions, limitations and reproduction commands](https://github.com/cainstudio/cain-42-public-evidence/blob/488458870c2714f6744527b417150028716df292/evidence/2027-01-01-research-and-engineering.md).
+
 **CAIN-42 passed its Scan 23 audit: 7 of 7 items PASS.** In [Scan 23](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026) on December 30, 2026, Grokbot, an external AI auditor commissioned by us, tested CAIN-42's public evidence at 15 locked commits. Overall verdict: **PASS**, for the public-evidence scope. 386 of 386 open-core tests passed, 73 evidence packages were verified with none refused, the published studies reproduced, and nothing changed during the audit. In Scan 17 the auditor's own run with fresh seeds had confirmed the five-generation result: handing on what was learned helps, in one made-up world. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they were not tested. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, [signed engine run](https://zenodo.org/records/25246277), run output not public; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so none of them counts as an independent scientific replication (Class E): that is open; the auditor counts 0. On record is one external reproduction (Class D): KSR-81R, signed by Darla Brown on December 15, 2026, 14 of 14 primary results, independence self-declared. This is an AI-assisted review, **not** an independent scientific replication. A commissioned paid reviewer ([Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)) has published checks; these are paid, not independent. Second-order improvement: **NOT ESTABLISHED**.
 
 Interactive, dependency-free evidence portal for CAIN-42's recursive self-improvement research.
